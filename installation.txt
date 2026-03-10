@@ -1,0 +1,15 @@
+# Install python venv
+sudo apt install python3-venv
+# Navigate to project
+cd project
+# Create virtual environment
+python -m venv .venv
+# Activate venv
+source .venv/bin/activate
+# Install python libraries
+pip install -r requirements.txt
+# Install depth.ai camera
+curl -fL http://docs.luxonis.com/install_dependencies.sh | bash
+# Run app
+python app.py
+# Open app from link in terminal

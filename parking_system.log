@@ -1,0 +1,2117 @@
+2025-06-08 21:41:15 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:41:18 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:41:18 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:41:18 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:41:18 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:41:18 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:41:18 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:41:18 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:41:18 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:41:18 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:41:18 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:41:18 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:41:19 | DEBUG    | system:read_load_cell:139 - Raw=60353, Weight=4.5g
+2025-06-08 21:41:20 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:20 | DEBUG    | system:read_load_cell:139 - Raw=60325, Weight=4.5g
+2025-06-08 21:41:21 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:21 | DEBUG    | system:read_load_cell:139 - Raw=60346, Weight=4.5g
+2025-06-08 21:41:22 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:23 | DEBUG    | system:read_load_cell:139 - Raw=60350, Weight=4.5g
+2025-06-08 21:41:24 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:24 | DEBUG    | system:read_load_cell:139 - Raw=60299, Weight=4.5g
+2025-06-08 21:41:25 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:25 | DEBUG    | system:read_load_cell:139 - Raw=60334, Weight=4.5g
+2025-06-08 21:41:26 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:27 | DEBUG    | system:read_load_cell:139 - Raw=60320, Weight=4.5g
+2025-06-08 21:41:28 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:28 | DEBUG    | system:read_load_cell:139 - Raw=60338, Weight=4.5g
+2025-06-08 21:41:29 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:29 | DEBUG    | system:read_load_cell:139 - Raw=60356, Weight=4.5g
+2025-06-08 21:41:30 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:31 | DEBUG    | system:read_load_cell:139 - Raw=60367, Weight=4.5g
+2025-06-08 21:41:32 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:32 | DEBUG    | system:read_load_cell:139 - Raw=60344, Weight=4.5g
+2025-06-08 21:41:33 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:33 | DEBUG    | system:read_load_cell:139 - Raw=60410, Weight=4.6g
+2025-06-08 21:41:34 | INFO     | system:run_parking_system:533 - Weight: 4.6g
+2025-06-08 21:41:35 | DEBUG    | system:read_load_cell:139 - Raw=60381, Weight=4.6g
+2025-06-08 21:41:36 | INFO     | system:run_parking_system:533 - Weight: 4.6g
+2025-06-08 21:41:36 | DEBUG    | system:read_load_cell:139 - Raw=60374, Weight=4.5g
+2025-06-08 21:41:37 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:38 | DEBUG    | system:read_load_cell:139 - Raw=60299, Weight=4.5g
+2025-06-08 21:41:39 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:39 | DEBUG    | system:read_load_cell:139 - Raw=59865, Weight=4.3g
+2025-06-08 21:41:40 | INFO     | system:run_parking_system:533 - Weight: 4.3g
+2025-06-08 21:41:40 | DEBUG    | system:read_load_cell:139 - Raw=59913, Weight=4.3g
+2025-06-08 21:41:41 | INFO     | system:run_parking_system:533 - Weight: 4.3g
+2025-06-08 21:41:42 | DEBUG    | system:read_load_cell:139 - Raw=60318, Weight=4.5g
+2025-06-08 21:41:43 | INFO     | system:run_parking_system:533 - Weight: 4.5g
+2025-06-08 21:41:43 | DEBUG    | system:read_load_cell:139 - Raw=58327, Weight=3.7g
+2025-06-08 21:41:44 | INFO     | system:run_parking_system:533 - Weight: 3.7g
+2025-06-08 21:41:44 | DEBUG    | system:read_load_cell:139 - Raw=52988, Weight=1.3g
+2025-06-08 21:41:45 | INFO     | system:run_parking_system:533 - Weight: 1.3g
+2025-06-08 21:41:46 | DEBUG    | system:read_load_cell:139 - Raw=69123, Weight=8.4g
+2025-06-08 21:41:47 | INFO     | system:run_parking_system:533 - Weight: 8.4g
+2025-06-08 21:41:47 | DEBUG    | system:read_load_cell:139 - Raw=59220, Weight=4.0g
+2025-06-08 21:41:48 | INFO     | system:run_parking_system:533 - Weight: 4.0g
+2025-06-08 21:41:48 | DEBUG    | system:read_load_cell:139 - Raw=57977, Weight=3.5g
+2025-06-08 21:41:49 | INFO     | system:run_parking_system:533 - Weight: 3.5g
+2025-06-08 21:41:50 | DEBUG    | system:read_load_cell:139 - Raw=62045, Weight=5.3g
+2025-06-08 21:41:51 | INFO     | system:run_parking_system:533 - Weight: 5.3g
+2025-06-08 21:41:51 | DEBUG    | system:read_load_cell:139 - Raw=49184, Weight=-0.4g
+2025-06-08 21:41:52 | INFO     | system:run_parking_system:533 - Weight: -0.4g
+2025-06-08 21:41:52 | DEBUG    | system:read_load_cell:139 - Raw=57229, Weight=3.2g
+2025-06-08 21:41:53 | INFO     | system:run_parking_system:533 - Weight: 3.2g
+2025-06-08 21:41:54 | DEBUG    | system:read_load_cell:139 - Raw=68485, Weight=8.1g
+2025-06-08 21:41:55 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:41:55 | DEBUG    | system:read_load_cell:139 - Raw=63569, Weight=6.0g
+2025-06-08 21:41:56 | INFO     | system:run_parking_system:533 - Weight: 6.0g
+2025-06-08 21:41:57 | DEBUG    | system:read_load_cell:139 - Raw=68605, Weight=8.2g
+2025-06-08 21:41:58 | INFO     | system:run_parking_system:533 - Weight: 8.2g
+2025-06-08 21:41:58 | DEBUG    | system:read_load_cell:139 - Raw=68558, Weight=8.1g
+2025-06-08 21:41:59 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:41:59 | DEBUG    | system:read_load_cell:139 - Raw=68540, Weight=8.1g
+2025-06-08 21:42:00 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:01 | DEBUG    | system:read_load_cell:139 - Raw=68570, Weight=8.1g
+2025-06-08 21:42:02 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:02 | DEBUG    | system:read_load_cell:139 - Raw=68552, Weight=8.1g
+2025-06-08 21:42:03 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:03 | DEBUG    | system:read_load_cell:139 - Raw=68555, Weight=8.1g
+2025-06-08 21:42:04 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:05 | DEBUG    | system:read_load_cell:139 - Raw=68571, Weight=8.1g
+2025-06-08 21:42:06 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:06 | DEBUG    | system:read_load_cell:139 - Raw=68573, Weight=8.1g
+2025-06-08 21:42:07 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:07 | DEBUG    | system:read_load_cell:139 - Raw=68723, Weight=8.2g
+2025-06-08 21:42:08 | INFO     | system:run_parking_system:533 - Weight: 8.2g
+2025-06-08 21:42:09 | DEBUG    | system:read_load_cell:139 - Raw=68628, Weight=8.2g
+2025-06-08 21:42:10 | INFO     | system:run_parking_system:533 - Weight: 8.2g
+2025-06-08 21:42:10 | DEBUG    | system:read_load_cell:139 - Raw=68568, Weight=8.1g
+2025-06-08 21:42:11 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:11 | DEBUG    | system:read_load_cell:139 - Raw=68583, Weight=8.2g
+2025-06-08 21:42:12 | INFO     | system:run_parking_system:533 - Weight: 8.2g
+2025-06-08 21:42:13 | DEBUG    | system:read_load_cell:139 - Raw=68530, Weight=8.1g
+2025-06-08 21:42:14 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:14 | DEBUG    | system:read_load_cell:139 - Raw=72849, Weight=10.0g
+2025-06-08 21:42:15 | INFO     | system:run_parking_system:533 - Weight: 10.0g
+2025-06-08 21:42:16 | DEBUG    | system:read_load_cell:139 - Raw=72872, Weight=10.0g
+2025-06-08 21:42:17 | INFO     | system:run_parking_system:533 - Weight: 10.0g
+2025-06-08 21:42:17 | DEBUG    | system:read_load_cell:139 - Raw=72874, Weight=10.0g
+2025-06-08 21:42:18 | INFO     | system:run_parking_system:533 - Weight: 10.0g
+2025-06-08 21:42:18 | DEBUG    | system:read_load_cell:139 - Raw=72820, Weight=10.0g
+2025-06-08 21:42:19 | INFO     | system:run_parking_system:533 - Weight: 10.0g
+2025-06-08 21:42:20 | DEBUG    | system:read_load_cell:139 - Raw=75418, Weight=11.1g
+2025-06-08 21:42:21 | INFO     | system:run_parking_system:533 - Weight: 11.1g
+2025-06-08 21:42:21 | DEBUG    | system:read_load_cell:139 - Raw=80159, Weight=13.2g
+2025-06-08 21:42:22 | INFO     | system:run_parking_system:533 - Weight: 13.2g
+2025-06-08 21:42:22 | DEBUG    | system:read_load_cell:139 - Raw=77171, Weight=11.9g
+2025-06-08 21:42:23 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:24 | DEBUG    | system:read_load_cell:139 - Raw=77164, Weight=11.9g
+2025-06-08 21:42:25 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:25 | DEBUG    | system:read_load_cell:139 - Raw=77140, Weight=11.9g
+2025-06-08 21:42:26 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:26 | DEBUG    | system:read_load_cell:139 - Raw=77148, Weight=11.9g
+2025-06-08 21:42:27 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:28 | DEBUG    | system:read_load_cell:139 - Raw=77145, Weight=11.9g
+2025-06-08 21:42:29 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:29 | DEBUG    | system:read_load_cell:139 - Raw=77126, Weight=11.9g
+2025-06-08 21:42:30 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:30 | DEBUG    | system:read_load_cell:139 - Raw=77108, Weight=11.9g
+2025-06-08 21:42:31 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:32 | DEBUG    | system:read_load_cell:139 - Raw=77102, Weight=11.9g
+2025-06-08 21:42:33 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:33 | DEBUG    | system:read_load_cell:139 - Raw=77113, Weight=11.9g
+2025-06-08 21:42:34 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:35 | DEBUG    | system:read_load_cell:139 - Raw=77131, Weight=11.9g
+2025-06-08 21:42:36 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:36 | DEBUG    | system:read_load_cell:139 - Raw=68580, Weight=8.1g
+2025-06-08 21:42:37 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:37 | DEBUG    | system:read_load_cell:139 - Raw=68567, Weight=8.1g
+2025-06-08 21:42:38 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:39 | DEBUG    | system:read_load_cell:139 - Raw=68543, Weight=8.1g
+2025-06-08 21:42:40 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:42:40 | DEBUG    | system:read_load_cell:139 - Raw=78460, Weight=12.5g
+2025-06-08 21:42:41 | INFO     | system:run_parking_system:533 - Weight: 12.5g
+2025-06-08 21:42:41 | DEBUG    | system:read_load_cell:139 - Raw=77137, Weight=11.9g
+2025-06-08 21:42:42 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:43 | DEBUG    | system:read_load_cell:139 - Raw=77152, Weight=11.9g
+2025-06-08 21:42:44 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:44 | DEBUG    | system:read_load_cell:139 - Raw=77113, Weight=11.9g
+2025-06-08 21:42:45 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:45 | DEBUG    | system:read_load_cell:139 - Raw=77127, Weight=11.9g
+2025-06-08 21:42:46 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:47 | DEBUG    | system:read_load_cell:139 - Raw=77123, Weight=11.9g
+2025-06-08 21:42:48 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:48 | DEBUG    | system:read_load_cell:139 - Raw=77172, Weight=11.9g
+2025-06-08 21:42:49 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:49 | DEBUG    | system:read_load_cell:139 - Raw=77167, Weight=11.9g
+2025-06-08 21:42:50 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:51 | DEBUG    | system:read_load_cell:139 - Raw=77144, Weight=11.9g
+2025-06-08 21:42:52 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:52 | DEBUG    | system:read_load_cell:139 - Raw=77144, Weight=11.9g
+2025-06-08 21:42:53 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:54 | DEBUG    | system:read_load_cell:139 - Raw=77133, Weight=11.9g
+2025-06-08 21:42:55 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:55 | DEBUG    | system:read_load_cell:139 - Raw=77159, Weight=11.9g
+2025-06-08 21:42:56 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:56 | DEBUG    | system:read_load_cell:139 - Raw=77128, Weight=11.9g
+2025-06-08 21:42:57 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:58 | DEBUG    | system:read_load_cell:139 - Raw=77130, Weight=11.9g
+2025-06-08 21:42:59 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:42:59 | DEBUG    | system:read_load_cell:139 - Raw=77136, Weight=11.9g
+2025-06-08 21:43:00 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:43:00 | DEBUG    | system:read_load_cell:139 - Raw=77181, Weight=11.9g
+2025-06-08 21:43:01 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:43:02 | DEBUG    | system:read_load_cell:139 - Raw=77133, Weight=11.9g
+2025-06-08 21:43:03 | INFO     | system:run_parking_system:533 - Weight: 11.9g
+2025-06-08 21:43:03 | DEBUG    | system:read_load_cell:139 - Raw=99966, Weight=21.9g
+2025-06-08 21:43:04 | INFO     | system:run_parking_system:533 - Weight: 21.9g
+2025-06-08 21:43:04 | DEBUG    | system:read_load_cell:139 - Raw=94162, Weight=19.4g
+2025-06-08 21:43:05 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:06 | DEBUG    | system:read_load_cell:139 - Raw=94273, Weight=19.4g
+2025-06-08 21:43:07 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:07 | DEBUG    | system:read_load_cell:139 - Raw=94257, Weight=19.4g
+2025-06-08 21:43:08 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:08 | DEBUG    | system:read_load_cell:139 - Raw=94259, Weight=19.4g
+2025-06-08 21:43:09 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:10 | DEBUG    | system:read_load_cell:139 - Raw=94233, Weight=19.4g
+2025-06-08 21:43:11 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:11 | DEBUG    | system:read_load_cell:139 - Raw=94236, Weight=19.4g
+2025-06-08 21:43:12 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:13 | DEBUG    | system:read_load_cell:139 - Raw=94252, Weight=19.4g
+2025-06-08 21:43:14 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:14 | DEBUG    | system:read_load_cell:139 - Raw=94262, Weight=19.4g
+2025-06-08 21:43:15 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:15 | DEBUG    | system:read_load_cell:139 - Raw=94238, Weight=19.4g
+2025-06-08 21:43:16 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:17 | DEBUG    | system:read_load_cell:139 - Raw=94229, Weight=19.4g
+2025-06-08 21:43:18 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:18 | DEBUG    | system:read_load_cell:139 - Raw=94233, Weight=19.4g
+2025-06-08 21:43:19 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:19 | DEBUG    | system:read_load_cell:139 - Raw=94230, Weight=19.4g
+2025-06-08 21:43:20 | INFO     | system:run_parking_system:533 - Weight: 19.4g
+2025-06-08 21:43:21 | DEBUG    | system:read_load_cell:139 - Raw=79512, Weight=12.9g
+2025-06-08 21:43:22 | INFO     | system:run_parking_system:533 - Weight: 12.9g
+2025-06-08 21:43:22 | DEBUG    | system:read_load_cell:139 - Raw=68501, Weight=8.1g
+2025-06-08 21:43:23 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:23 | DEBUG    | system:read_load_cell:139 - Raw=68532, Weight=8.1g
+2025-06-08 21:43:24 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:25 | DEBUG    | system:read_load_cell:139 - Raw=68527, Weight=8.1g
+2025-06-08 21:43:26 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:26 | DEBUG    | system:read_load_cell:139 - Raw=68520, Weight=8.1g
+2025-06-08 21:43:27 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:27 | DEBUG    | system:read_load_cell:139 - Raw=68495, Weight=8.1g
+2025-06-08 21:43:28 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:29 | DEBUG    | system:read_load_cell:139 - Raw=68548, Weight=8.1g
+2025-06-08 21:43:30 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:30 | DEBUG    | system:read_load_cell:139 - Raw=71059, Weight=9.2g
+2025-06-08 21:43:31 | INFO     | system:run_parking_system:533 - Weight: 9.2g
+2025-06-08 21:43:32 | DEBUG    | system:read_load_cell:139 - Raw=68575, Weight=8.1g
+2025-06-08 21:43:33 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:33 | DEBUG    | system:read_load_cell:139 - Raw=68525, Weight=8.1g
+2025-06-08 21:43:34 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:34 | DEBUG    | system:read_load_cell:139 - Raw=83688, Weight=14.8g
+2025-06-08 21:43:35 | INFO     | system:run_parking_system:533 - Weight: 14.8g
+2025-06-08 21:43:36 | DEBUG    | system:read_load_cell:139 - Raw=68569, Weight=8.1g
+2025-06-08 21:43:37 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:37 | DEBUG    | system:read_load_cell:139 - Raw=68522, Weight=8.1g
+2025-06-08 21:43:38 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:38 | DEBUG    | system:read_load_cell:139 - Raw=68546, Weight=8.1g
+2025-06-08 21:43:39 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:40 | DEBUG    | system:read_load_cell:139 - Raw=78294, Weight=12.4g
+2025-06-08 21:43:41 | INFO     | system:run_parking_system:533 - Weight: 12.4g
+2025-06-08 21:43:41 | DEBUG    | system:read_load_cell:139 - Raw=81267, Weight=13.7g
+2025-06-08 21:43:42 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:43 | DEBUG    | system:read_load_cell:139 - Raw=81295, Weight=13.7g
+2025-06-08 21:43:44 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:44 | DEBUG    | system:read_load_cell:139 - Raw=81229, Weight=13.7g
+2025-06-08 21:43:45 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:45 | DEBUG    | system:read_load_cell:139 - Raw=81261, Weight=13.7g
+2025-06-08 21:43:46 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:47 | DEBUG    | system:read_load_cell:139 - Raw=81261, Weight=13.7g
+2025-06-08 21:43:48 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:48 | DEBUG    | system:read_load_cell:139 - Raw=81267, Weight=13.7g
+2025-06-08 21:43:49 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:49 | DEBUG    | system:read_load_cell:139 - Raw=81278, Weight=13.7g
+2025-06-08 21:43:50 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:51 | DEBUG    | system:read_load_cell:139 - Raw=81194, Weight=13.7g
+2025-06-08 21:43:52 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:52 | DEBUG    | system:read_load_cell:139 - Raw=81287, Weight=13.7g
+2025-06-08 21:43:53 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:53 | DEBUG    | system:read_load_cell:139 - Raw=81297, Weight=13.7g
+2025-06-08 21:43:54 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:55 | DEBUG    | system:read_load_cell:139 - Raw=81298, Weight=13.7g
+2025-06-08 21:43:56 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:56 | DEBUG    | system:read_load_cell:139 - Raw=81286, Weight=13.7g
+2025-06-08 21:43:57 | INFO     | system:run_parking_system:533 - Weight: 13.7g
+2025-06-08 21:43:57 | DEBUG    | system:read_load_cell:139 - Raw=68506, Weight=8.1g
+2025-06-08 21:43:58 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:43:59 | DEBUG    | system:read_load_cell:139 - Raw=68504, Weight=8.1g
+2025-06-08 21:44:00 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:44:00 | DEBUG    | system:read_load_cell:139 - Raw=68539, Weight=8.1g
+2025-06-08 21:44:01 | INFO     | system:run_parking_system:533 - Weight: 8.1g
+2025-06-08 21:44:02 | DEBUG    | system:read_load_cell:139 - Raw=68160, Weight=8.0g
+2025-06-08 21:44:03 | INFO     | system:run_parking_system:533 - Weight: 8.0g
+2025-06-08 21:44:03 | DEBUG    | system:read_load_cell:139 - Raw=67645, Weight=7.7g
+2025-06-08 21:44:04 | INFO     | system:run_parking_system:533 - Weight: 7.7g
+2025-06-08 21:44:04 | DEBUG    | system:read_load_cell:139 - Raw=58565, Weight=3.8g
+2025-06-08 21:44:05 | INFO     | system:run_parking_system:533 - Weight: 3.8g
+2025-06-08 21:44:06 | DEBUG    | system:read_load_cell:139 - Raw=58505, Weight=3.7g
+2025-06-08 21:44:07 | INFO     | system:run_parking_system:533 - Weight: 3.7g
+2025-06-08 21:44:07 | DEBUG    | system:read_load_cell:139 - Raw=58536, Weight=3.7g
+2025-06-08 21:44:08 | INFO     | system:run_parking_system:533 - Weight: 3.7g
+2025-06-08 21:44:08 | DEBUG    | system:read_load_cell:139 - Raw=58519, Weight=3.7g
+2025-06-08 21:44:09 | INFO     | system:run_parking_system:533 - Weight: 3.7g
+2025-06-08 21:46:42 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:46:45 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:46:45 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:46:45 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:46:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:46:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:46:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:46:45 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:46:45 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:46:45 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:46:45 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:46:45 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:46:45 | WARNING  | system:run_parking_system:522 - Gas detected! Emergency stop - breaking loop for safety
+2025-06-08 21:46:45 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 21:48:14 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:48:16 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:48:16 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:48:16 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:48:16 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:48:16 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:48:16 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:48:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:48:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:48:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:48:16 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:48:16 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:48:16 | WARNING  | system:run_parking_system:522 - Gas detected! Emergency stop - breaking loop for safety
+2025-06-08 21:48:16 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 21:54:18 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:54:20 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:54:20 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:54:20 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:54:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:54:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:54:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:54:20 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:54:20 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:54:20 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:54:20 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:54:20 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:54:20 | WARNING  | system:run_parking_system:522 - Gas detected! Emergency stop - breaking loop for safety
+2025-06-08 21:54:20 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 21:55:24 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:55:27 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:55:27 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:55:27 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:55:27 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:27 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:27 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:27 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:27 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:27 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:27 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:55:27 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:55:27 | WARNING  | system:run_parking_system:522 - Gas detected! Emergency stop - breaking loop for safety
+2025-06-08 21:55:27 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 21:55:52 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:55:54 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:55:54 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:55:54 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:55:54 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:54 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:54 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:55:54 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:54 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:54 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:55:54 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:55:54 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:55:54 | DEBUG    | system:read_load_cell:139 - Raw=59962, Weight=-3.8g
+2025-06-08 21:55:55 | INFO     | system:run_parking_system:533 - Weight: -3.8g
+2025-06-08 21:55:55 | DEBUG    | system:read_load_cell:139 - Raw=60005, Weight=-3.7g
+2025-06-08 21:55:56 | INFO     | system:run_parking_system:533 - Weight: -3.7g
+2025-06-08 21:55:57 | DEBUG    | system:read_load_cell:139 - Raw=59997, Weight=-3.7g
+2025-06-08 21:55:58 | INFO     | system:run_parking_system:533 - Weight: -3.7g
+2025-06-08 21:55:58 | DEBUG    | system:read_load_cell:139 - Raw=60102, Weight=-3.7g
+2025-06-08 21:55:59 | INFO     | system:run_parking_system:533 - Weight: -3.7g
+2025-06-08 21:55:59 | DEBUG    | system:read_load_cell:139 - Raw=58180, Weight=-4.5g
+2025-06-08 21:56:00 | INFO     | system:run_parking_system:533 - Weight: -4.5g
+2025-06-08 21:56:01 | DEBUG    | system:read_load_cell:139 - Raw=68952, Weight=0.2g
+2025-06-08 21:56:02 | INFO     | system:run_parking_system:533 - Weight: 0.2g
+2025-06-08 21:56:03 | DEBUG    | system:read_load_cell:139 - Raw=68605, Weight=0.0g
+2025-06-08 21:56:04 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:04 | DEBUG    | system:read_load_cell:139 - Raw=68604, Weight=0.0g
+2025-06-08 21:56:05 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:05 | DEBUG    | system:read_load_cell:139 - Raw=68582, Weight=0.0g
+2025-06-08 21:56:06 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:07 | DEBUG    | system:read_load_cell:139 - Raw=68600, Weight=0.0g
+2025-06-08 21:56:08 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:08 | DEBUG    | system:read_load_cell:139 - Raw=68565, Weight=0.0g
+2025-06-08 21:56:09 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:09 | DEBUG    | system:read_load_cell:139 - Raw=68560, Weight=0.0g
+2025-06-08 21:56:10 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:11 | DEBUG    | system:read_load_cell:139 - Raw=72862, Weight=1.9g
+2025-06-08 21:56:12 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:12 | DEBUG    | system:read_load_cell:139 - Raw=72862, Weight=1.9g
+2025-06-08 21:56:13 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:13 | DEBUG    | system:read_load_cell:139 - Raw=72870, Weight=1.9g
+2025-06-08 21:56:14 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:15 | DEBUG    | system:read_load_cell:139 - Raw=72892, Weight=1.9g
+2025-06-08 21:56:16 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:16 | DEBUG    | system:read_load_cell:139 - Raw=72798, Weight=1.9g
+2025-06-08 21:56:17 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:18 | DEBUG    | system:read_load_cell:139 - Raw=72750, Weight=1.8g
+2025-06-08 21:56:19 | INFO     | system:run_parking_system:533 - Weight: 1.8g
+2025-06-08 21:56:19 | DEBUG    | system:read_load_cell:139 - Raw=72840, Weight=1.9g
+2025-06-08 21:56:20 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:20 | DEBUG    | system:read_load_cell:139 - Raw=72822, Weight=1.9g
+2025-06-08 21:56:21 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:22 | DEBUG    | system:read_load_cell:139 - Raw=72783, Weight=1.9g
+2025-06-08 21:56:23 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:23 | DEBUG    | system:read_load_cell:139 - Raw=72812, Weight=1.9g
+2025-06-08 21:56:24 | INFO     | system:run_parking_system:533 - Weight: 1.9g
+2025-06-08 21:56:24 | DEBUG    | system:read_load_cell:139 - Raw=68517, Weight=-0.0g
+2025-06-08 21:56:25 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:26 | DEBUG    | system:read_load_cell:139 - Raw=68532, Weight=-0.0g
+2025-06-08 21:56:27 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:27 | DEBUG    | system:read_load_cell:139 - Raw=68557, Weight=0.0g
+2025-06-08 21:56:28 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:28 | DEBUG    | system:read_load_cell:139 - Raw=68565, Weight=0.0g
+2025-06-08 21:56:29 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:30 | DEBUG    | system:read_load_cell:139 - Raw=68553, Weight=0.0g
+2025-06-08 21:56:31 | INFO     | system:run_parking_system:533 - Weight: 0.0g
+2025-06-08 21:56:31 | DEBUG    | system:read_load_cell:139 - Raw=68449, Weight=-0.0g
+2025-06-08 21:56:32 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:32 | DEBUG    | system:read_load_cell:139 - Raw=68455, Weight=-0.0g
+2025-06-08 21:56:33 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:34 | DEBUG    | system:read_load_cell:139 - Raw=68465, Weight=-0.0g
+2025-06-08 21:56:35 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:35 | DEBUG    | system:read_load_cell:139 - Raw=68464, Weight=-0.0g
+2025-06-08 21:56:36 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:37 | DEBUG    | system:read_load_cell:139 - Raw=68509, Weight=-0.0g
+2025-06-08 21:56:38 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:38 | DEBUG    | system:read_load_cell:139 - Raw=68503, Weight=-0.0g
+2025-06-08 21:56:39 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:39 | DEBUG    | system:read_load_cell:139 - Raw=68518, Weight=-0.0g
+2025-06-08 21:56:40 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:41 | DEBUG    | system:read_load_cell:139 - Raw=68516, Weight=-0.0g
+2025-06-08 21:56:42 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:42 | DEBUG    | system:read_load_cell:139 - Raw=68513, Weight=-0.0g
+2025-06-08 21:56:43 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:43 | DEBUG    | system:read_load_cell:139 - Raw=68469, Weight=-0.0g
+2025-06-08 21:56:44 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:45 | DEBUG    | system:read_load_cell:139 - Raw=68449, Weight=-0.0g
+2025-06-08 21:56:46 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:46 | DEBUG    | system:read_load_cell:139 - Raw=68421, Weight=-0.1g
+2025-06-08 21:56:47 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:56:47 | DEBUG    | system:read_load_cell:139 - Raw=68418, Weight=-0.1g
+2025-06-08 21:56:48 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:56:49 | DEBUG    | system:read_load_cell:139 - Raw=68408, Weight=-0.1g
+2025-06-08 21:56:50 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:56:50 | DEBUG    | system:read_load_cell:139 - Raw=68465, Weight=-0.0g
+2025-06-08 21:56:51 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:51 | DEBUG    | system:read_load_cell:139 - Raw=68457, Weight=-0.0g
+2025-06-08 21:56:52 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:53 | DEBUG    | system:read_load_cell:139 - Raw=68460, Weight=-0.0g
+2025-06-08 21:56:54 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:54 | DEBUG    | system:read_load_cell:139 - Raw=68465, Weight=-0.0g
+2025-06-08 21:56:55 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:56 | DEBUG    | system:read_load_cell:139 - Raw=68455, Weight=-0.0g
+2025-06-08 21:56:57 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:57 | DEBUG    | system:read_load_cell:139 - Raw=68471, Weight=-0.0g
+2025-06-08 21:56:58 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:56:58 | DEBUG    | system:read_load_cell:139 - Raw=68419, Weight=-0.1g
+2025-06-08 21:56:59 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:57:00 | DEBUG    | system:read_load_cell:139 - Raw=68404, Weight=-0.1g
+2025-06-08 21:57:01 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:57:01 | DEBUG    | system:read_load_cell:139 - Raw=68457, Weight=-0.0g
+2025-06-08 21:57:02 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:02 | DEBUG    | system:read_load_cell:139 - Raw=68441, Weight=-0.0g
+2025-06-08 21:57:03 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:04 | DEBUG    | system:read_load_cell:139 - Raw=68463, Weight=-0.0g
+2025-06-08 21:57:05 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:05 | DEBUG    | system:read_load_cell:139 - Raw=68488, Weight=-0.0g
+2025-06-08 21:57:06 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:06 | DEBUG    | system:read_load_cell:139 - Raw=68529, Weight=-0.0g
+2025-06-08 21:57:07 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:08 | DEBUG    | system:read_load_cell:139 - Raw=68480, Weight=-0.0g
+2025-06-08 21:57:09 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:09 | DEBUG    | system:read_load_cell:139 - Raw=68511, Weight=-0.0g
+2025-06-08 21:57:10 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:11 | DEBUG    | system:read_load_cell:139 - Raw=68489, Weight=-0.0g
+2025-06-08 21:57:12 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:12 | DEBUG    | system:read_load_cell:139 - Raw=68523, Weight=-0.0g
+2025-06-08 21:57:13 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:13 | DEBUG    | system:read_load_cell:139 - Raw=68448, Weight=-0.0g
+2025-06-08 21:57:14 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:15 | DEBUG    | system:read_load_cell:139 - Raw=68495, Weight=-0.0g
+2025-06-08 21:57:16 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:16 | DEBUG    | system:read_load_cell:139 - Raw=68502, Weight=-0.0g
+2025-06-08 21:57:17 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:17 | DEBUG    | system:read_load_cell:139 - Raw=68518, Weight=-0.0g
+2025-06-08 21:57:18 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:19 | DEBUG    | system:read_load_cell:139 - Raw=68463, Weight=-0.0g
+2025-06-08 21:57:20 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:20 | DEBUG    | system:read_load_cell:139 - Raw=68498, Weight=-0.0g
+2025-06-08 21:57:21 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:21 | DEBUG    | system:read_load_cell:139 - Raw=68506, Weight=-0.0g
+2025-06-08 21:57:22 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:23 | DEBUG    | system:read_load_cell:139 - Raw=68495, Weight=-0.0g
+2025-06-08 21:57:24 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:24 | DEBUG    | system:read_load_cell:139 - Raw=68499, Weight=-0.0g
+2025-06-08 21:57:25 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:25 | DEBUG    | system:read_load_cell:139 - Raw=68451, Weight=-0.0g
+2025-06-08 21:57:26 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:27 | DEBUG    | system:read_load_cell:139 - Raw=68404, Weight=-0.1g
+2025-06-08 21:57:28 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:57:28 | DEBUG    | system:read_load_cell:139 - Raw=68390, Weight=-0.1g
+2025-06-08 21:57:29 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:57:30 | DEBUG    | system:read_load_cell:139 - Raw=68430, Weight=-0.0g
+2025-06-08 21:57:31 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:31 | DEBUG    | system:read_load_cell:139 - Raw=68455, Weight=-0.0g
+2025-06-08 21:57:32 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:32 | DEBUG    | system:read_load_cell:139 - Raw=68418, Weight=-0.1g
+2025-06-08 21:57:33 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:57:34 | DEBUG    | system:read_load_cell:139 - Raw=68450, Weight=-0.0g
+2025-06-08 21:57:35 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:35 | DEBUG    | system:read_load_cell:139 - Raw=68461, Weight=-0.0g
+2025-06-08 21:57:36 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:36 | DEBUG    | system:read_load_cell:139 - Raw=68460, Weight=-0.0g
+2025-06-08 21:57:37 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:38 | DEBUG    | system:read_load_cell:139 - Raw=68446, Weight=-0.0g
+2025-06-08 21:57:39 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:57:39 | DEBUG    | system:read_load_cell:139 - Raw=68465, Weight=-0.0g
+2025-06-08 21:58:06 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 21:58:08 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 21:58:08 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 21:58:08 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 21:58:08 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:58:08 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:58:08 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 21:58:08 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:58:08 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:58:08 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 21:58:08 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 21:58:08 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 21:58:09 | DEBUG    | system:read_load_cell:139 - Raw=68456, Weight=-0.5g
+2025-06-08 21:58:10 | INFO     | system:run_parking_system:533 - Weight: -0.5g
+2025-06-08 21:58:10 | DEBUG    | system:read_load_cell:139 - Raw=68512, Weight=-0.2g
+2025-06-08 21:58:11 | INFO     | system:run_parking_system:533 - Weight: -0.2g
+2025-06-08 21:58:11 | DEBUG    | system:read_load_cell:139 - Raw=68413, Weight=-0.8g
+2025-06-08 21:58:12 | INFO     | system:run_parking_system:533 - Weight: -0.8g
+2025-06-08 21:58:13 | DEBUG    | system:read_load_cell:139 - Raw=68432, Weight=-0.6g
+2025-06-08 21:58:14 | INFO     | system:run_parking_system:533 - Weight: -0.6g
+2025-06-08 21:58:14 | DEBUG    | system:read_load_cell:139 - Raw=68465, Weight=-0.4g
+2025-06-08 21:58:15 | INFO     | system:run_parking_system:533 - Weight: -0.4g
+2025-06-08 21:58:16 | DEBUG    | system:read_load_cell:139 - Raw=68458, Weight=-0.5g
+2025-06-08 21:58:17 | INFO     | system:run_parking_system:533 - Weight: -0.5g
+2025-06-08 21:58:17 | DEBUG    | system:read_load_cell:139 - Raw=68433, Weight=-0.6g
+2025-06-08 21:58:18 | INFO     | system:run_parking_system:533 - Weight: -0.6g
+2025-06-08 21:58:18 | DEBUG    | system:read_load_cell:139 - Raw=73676, Weight=30.8g
+2025-06-08 21:58:19 | INFO     | system:run_parking_system:533 - Weight: 30.8g
+2025-06-08 21:58:20 | DEBUG    | system:read_load_cell:139 - Raw=72717, Weight=25.0g
+2025-06-08 21:58:21 | INFO     | system:run_parking_system:533 - Weight: 25.0g
+2025-06-08 21:58:21 | DEBUG    | system:read_load_cell:139 - Raw=72761, Weight=25.3g
+2025-06-08 21:58:22 | INFO     | system:run_parking_system:533 - Weight: 25.3g
+2025-06-08 21:58:22 | DEBUG    | system:read_load_cell:139 - Raw=72761, Weight=25.3g
+2025-06-08 21:58:23 | INFO     | system:run_parking_system:533 - Weight: 25.3g
+2025-06-08 21:58:24 | DEBUG    | system:read_load_cell:139 - Raw=72697, Weight=24.9g
+2025-06-08 21:58:25 | INFO     | system:run_parking_system:533 - Weight: 24.9g
+2025-06-08 21:58:25 | DEBUG    | system:read_load_cell:139 - Raw=72717, Weight=25.0g
+2025-06-08 21:58:26 | INFO     | system:run_parking_system:533 - Weight: 25.0g
+2025-06-08 21:58:26 | DEBUG    | system:read_load_cell:139 - Raw=72758, Weight=25.3g
+2025-06-08 21:58:27 | INFO     | system:run_parking_system:533 - Weight: 25.3g
+2025-06-08 21:58:28 | DEBUG    | system:read_load_cell:139 - Raw=72715, Weight=25.0g
+2025-06-08 21:58:29 | INFO     | system:run_parking_system:533 - Weight: 25.0g
+2025-06-08 21:58:29 | DEBUG    | system:read_load_cell:139 - Raw=72770, Weight=25.3g
+2025-06-08 21:58:30 | INFO     | system:run_parking_system:533 - Weight: 25.3g
+2025-06-08 21:58:30 | DEBUG    | system:read_load_cell:139 - Raw=72771, Weight=25.3g
+2025-06-08 21:58:31 | INFO     | system:run_parking_system:533 - Weight: 25.3g
+2025-06-08 21:58:32 | DEBUG    | system:read_load_cell:139 - Raw=78562, Weight=60.0g
+2025-06-08 21:58:33 | INFO     | system:run_parking_system:533 - Weight: 60.0g
+2025-06-08 21:58:33 | DEBUG    | system:read_load_cell:139 - Raw=77022, Weight=50.8g
+2025-06-08 21:58:34 | INFO     | system:run_parking_system:533 - Weight: 50.8g
+2025-06-08 21:58:35 | DEBUG    | system:read_load_cell:139 - Raw=77013, Weight=50.7g
+2025-06-08 21:58:36 | INFO     | system:run_parking_system:533 - Weight: 50.7g
+2025-06-08 21:58:36 | DEBUG    | system:read_load_cell:139 - Raw=76977, Weight=50.5g
+2025-06-08 21:58:37 | INFO     | system:run_parking_system:533 - Weight: 50.5g
+2025-06-08 21:58:37 | DEBUG    | system:read_load_cell:139 - Raw=77017, Weight=50.8g
+2025-06-08 21:58:38 | INFO     | system:run_parking_system:533 - Weight: 50.8g
+2025-06-08 21:58:39 | DEBUG    | system:read_load_cell:139 - Raw=68478, Weight=-0.4g
+2025-06-08 21:58:40 | INFO     | system:run_parking_system:533 - Weight: -0.4g
+2025-06-08 21:58:40 | DEBUG    | system:read_load_cell:139 - Raw=68491, Weight=-0.3g
+2025-06-08 21:58:41 | INFO     | system:run_parking_system:533 - Weight: -0.3g
+2025-06-08 21:58:41 | DEBUG    | system:read_load_cell:139 - Raw=68473, Weight=-0.4g
+2025-06-08 21:58:42 | INFO     | system:run_parking_system:533 - Weight: -0.4g
+2025-06-08 21:58:43 | DEBUG    | system:read_load_cell:139 - Raw=68144, Weight=-2.4g
+2025-06-08 21:58:44 | INFO     | system:run_parking_system:533 - Weight: -2.4g
+2025-06-08 21:58:44 | DEBUG    | system:read_load_cell:139 - Raw=68231, Weight=-1.8g
+2025-06-08 21:58:45 | INFO     | system:run_parking_system:533 - Weight: -1.8g
+2025-06-08 21:58:45 | DEBUG    | system:read_load_cell:139 - Raw=68414, Weight=-0.7g
+2025-06-08 21:58:46 | INFO     | system:run_parking_system:533 - Weight: -0.7g
+2025-06-08 21:58:47 | DEBUG    | system:read_load_cell:139 - Raw=68460, Weight=-0.5g
+2025-06-08 21:58:48 | INFO     | system:run_parking_system:533 - Weight: -0.5g
+2025-06-08 21:58:48 | DEBUG    | system:read_load_cell:139 - Raw=68516, Weight=-0.1g
+2025-06-08 21:58:49 | INFO     | system:run_parking_system:533 - Weight: -0.1g
+2025-06-08 21:58:49 | DEBUG    | system:read_load_cell:139 - Raw=68538, Weight=-0.0g
+2025-06-08 21:58:50 | INFO     | system:run_parking_system:533 - Weight: -0.0g
+2025-06-08 21:58:51 | DEBUG    | system:read_load_cell:139 - Raw=68477, Weight=-0.4g
+2025-06-08 21:58:52 | INFO     | system:run_parking_system:533 - Weight: -0.4g
+2025-06-08 21:58:52 | DEBUG    | system:read_load_cell:139 - Raw=68501, Weight=-0.2g
+2025-06-08 21:58:53 | INFO     | system:run_parking_system:533 - Weight: -0.2g
+2025-06-08 21:58:54 | DEBUG    | system:read_load_cell:139 - Raw=76965, Weight=50.5g
+2025-06-08 21:58:55 | INFO     | system:run_parking_system:533 - Weight: 50.5g
+2025-06-08 21:58:55 | DEBUG    | system:read_load_cell:139 - Raw=81641, Weight=78.5g
+2025-06-08 21:58:56 | INFO     | system:run_parking_system:533 - Weight: 78.5g
+2025-06-08 21:58:56 | DEBUG    | system:read_load_cell:139 - Raw=81655, Weight=78.5g
+2025-06-08 21:58:57 | INFO     | system:run_parking_system:533 - Weight: 78.5g
+2025-06-08 21:58:58 | DEBUG    | system:read_load_cell:139 - Raw=81645, Weight=78.5g
+2025-06-08 21:58:59 | INFO     | system:run_parking_system:533 - Weight: 78.5g
+2025-06-08 21:58:59 | DEBUG    | system:read_load_cell:139 - Raw=81626, Weight=78.4g
+2025-06-08 21:59:00 | INFO     | system:run_parking_system:533 - Weight: 78.4g
+2025-06-08 21:59:00 | DEBUG    | system:read_load_cell:139 - Raw=81721, Weight=78.9g
+2025-06-08 21:59:01 | INFO     | system:run_parking_system:533 - Weight: 78.9g
+2025-06-08 21:59:02 | DEBUG    | system:read_load_cell:139 - Raw=81683, Weight=78.7g
+2025-06-08 21:59:03 | INFO     | system:run_parking_system:533 - Weight: 78.7g
+2025-06-08 21:59:03 | DEBUG    | system:read_load_cell:139 - Raw=81781, Weight=79.3g
+2025-06-08 21:59:04 | INFO     | system:run_parking_system:533 - Weight: 79.3g
+2025-06-08 21:59:04 | DEBUG    | system:read_load_cell:139 - Raw=68418, Weight=-0.7g
+2025-06-08 21:59:05 | INFO     | system:run_parking_system:533 - Weight: -0.7g
+2025-06-08 21:59:06 | DEBUG    | system:read_load_cell:139 - Raw=66990, Weight=-9.3g
+2025-06-08 22:04:01 | INFO     | system:run_parking_system:507 - GPIO setup complete
+2025-06-08 22:04:04 | INFO     | system:run_parking_system:509 - Load cell initialized
+2025-06-08 22:04:04 | INFO     | system:run_parking_system:510 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:04:04 | INFO     | system:run_parking_system:512 - Camera pipeline created
+2025-06-08 22:04:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:04:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:04:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:04:04 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:04 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:04 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:04 | INFO     | system:run_parking_system:515 - Stepper motors initialized and enabled
+2025-06-08 22:04:04 | INFO     | system:run_parking_system:517 - All systems initialized
+2025-06-08 22:04:04 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:04 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:04 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:07 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:07 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:07 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:09 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:09 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:12 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:12 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:12 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:14 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:14 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:14 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:17 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:17 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:19 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:19 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:19 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:22 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:22 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:22 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:24 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:24 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:24 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:27 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:27 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:27 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:29 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:29 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:29 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:32 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:32 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:32 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:34 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:34 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:34 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:37 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:37 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:37 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:39 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:39 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:39 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:42 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:42 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:42 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:44 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:44 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:44 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:47 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:47 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:47 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:49 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:49 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:49 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:52 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:52 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:52 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:54 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:54 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:54 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:04:57 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:04:57 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:04:57 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:00 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:00 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:00 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:02 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:02 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:02 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:05 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:05 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:05 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:07 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:07 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:07 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:09 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:09 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:12 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:12 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:12 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:14 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:14 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:14 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:17 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:17 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:19 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:19 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:19 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:22 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:22 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:22 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:24 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:24 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:24 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:27 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:27 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:27 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:29 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:29 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:29 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:32 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:32 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:32 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:34 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:34 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:34 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:05:37 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:05:37 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:05:37 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:09:39 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 22:11:07 | INFO     | system:run_parking_system:508 - GPIO setup complete
+2025-06-08 22:11:09 | INFO     | system:run_parking_system:510 - Load cell initialized
+2025-06-08 22:11:09 | INFO     | system:run_parking_system:511 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:11:09 | INFO     | system:run_parking_system:513 - Camera pipeline created
+2025-06-08 22:11:09 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:11:09 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:11:09 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:11:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:11:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:11:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:11:09 | INFO     | system:run_parking_system:516 - Stepper motors initialized and enabled
+2025-06-08 22:11:09 | INFO     | system:run_parking_system:518 - All systems initialized
+2025-06-08 22:11:10 | DEBUG    | system:read_load_cell:139 - Raw=59019, Weight=-57.0g
+2025-06-08 22:11:11 | INFO     | system:run_parking_system:534 - Weight: -57.0g
+2025-06-08 22:11:12 | DEBUG    | system:read_load_cell:139 - Raw=58975, Weight=-57.3g
+2025-06-08 22:11:13 | INFO     | system:run_parking_system:534 - Weight: -57.3g
+2025-06-08 22:11:13 | DEBUG    | system:read_load_cell:139 - Raw=10625, Weight=-346.8g
+2025-06-08 22:11:14 | INFO     | system:run_parking_system:534 - Weight: -346.8g
+2025-06-08 22:11:14 | DEBUG    | system:read_load_cell:139 - Raw=-2584577, Weight=-15886.9g
+2025-06-08 22:11:15 | INFO     | system:run_parking_system:534 - Weight: -15886.9g
+2025-06-08 22:11:16 | DEBUG    | system:read_load_cell:139 - Raw=87105, Weight=111.2g
+2025-06-08 22:11:17 | INFO     | system:run_parking_system:534 - Weight: 111.2g
+2025-06-08 22:11:17 | DEBUG    | system:read_load_cell:139 - Raw=36698, Weight=-190.7g
+2025-06-08 22:11:18 | INFO     | system:run_parking_system:534 - Weight: -190.7g
+2025-06-08 22:11:19 | DEBUG    | system:read_load_cell:139 - Raw=67752, Weight=-4.7g
+2025-06-08 22:11:20 | INFO     | system:run_parking_system:534 - Weight: -4.7g
+2025-06-08 22:11:20 | DEBUG    | system:read_load_cell:139 - Raw=80013, Weight=68.7g
+2025-06-08 22:11:21 | INFO     | system:run_parking_system:534 - Weight: 68.7g
+2025-06-08 22:11:21 | INFO     | system:run_parking_system:536 - Gate is opening
+2025-06-08 22:11:23 | INFO     | system:run_parking_system:544 - Wait for car to be in position
+2025-06-08 22:11:29 | ERROR    | system:run_parking_system:578 - Error reading load cell: Cannot find any device with given deviceInfo
+2025-06-08 22:11:29 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 22:17:28 | INFO     | system:run_parking_system:508 - GPIO setup complete
+2025-06-08 22:17:30 | INFO     | system:run_parking_system:510 - Load cell initialized
+2025-06-08 22:17:30 | INFO     | system:run_parking_system:511 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:17:30 | INFO     | system:run_parking_system:513 - Camera pipeline created
+2025-06-08 22:17:30 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:17:30 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:17:30 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:17:30 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:17:30 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:17:30 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:17:30 | INFO     | system:run_parking_system:516 - Stepper motors initialized and enabled
+2025-06-08 22:17:30 | INFO     | system:run_parking_system:518 - All systems initialized
+2025-06-08 22:17:30 | DEBUG    | system:read_load_cell:139 - Raw=68724, Weight=1.1g
+2025-06-08 22:17:31 | INFO     | system:run_parking_system:534 - Weight: 1.1g
+2025-06-08 22:17:32 | DEBUG    | system:read_load_cell:139 - Raw=68676, Weight=0.8g
+2025-06-08 22:17:33 | INFO     | system:run_parking_system:534 - Weight: 0.8g
+2025-06-08 22:17:33 | DEBUG    | system:read_load_cell:139 - Raw=68819, Weight=1.7g
+2025-06-08 22:17:34 | INFO     | system:run_parking_system:534 - Weight: 1.7g
+2025-06-08 22:17:35 | DEBUG    | system:read_load_cell:139 - Raw=68915, Weight=2.3g
+2025-06-08 22:17:36 | INFO     | system:run_parking_system:534 - Weight: 2.3g
+2025-06-08 22:17:36 | DEBUG    | system:read_load_cell:139 - Raw=98108, Weight=177.1g
+2025-06-08 22:17:37 | INFO     | system:run_parking_system:534 - Weight: 177.1g
+2025-06-08 22:17:37 | DEBUG    | system:read_load_cell:139 - Raw=4194303, Weight=24705.2g
+2025-06-08 22:17:38 | INFO     | system:run_parking_system:534 - Weight: 24705.2g
+2025-06-08 22:17:39 | DEBUG    | system:read_load_cell:139 - Raw=220273, Weight=908.6g
+2025-06-08 22:17:40 | INFO     | system:run_parking_system:534 - Weight: 908.6g
+2025-06-08 22:17:40 | DEBUG    | system:read_load_cell:139 - Raw=205897, Weight=822.5g
+2025-06-08 22:17:41 | INFO     | system:run_parking_system:534 - Weight: 822.5g
+2025-06-08 22:17:41 | DEBUG    | system:read_load_cell:139 - Raw=181172, Weight=674.4g
+2025-06-08 22:17:42 | INFO     | system:run_parking_system:534 - Weight: 674.4g
+2025-06-08 22:17:43 | DEBUG    | system:read_load_cell:139 - Raw=154731, Weight=516.1g
+2025-06-08 22:17:44 | INFO     | system:run_parking_system:534 - Weight: 516.1g
+2025-06-08 22:17:44 | DEBUG    | system:read_load_cell:139 - Raw=121354, Weight=316.3g
+2025-06-08 22:17:45 | INFO     | system:run_parking_system:534 - Weight: 316.3g
+2025-06-08 22:17:45 | DEBUG    | system:read_load_cell:139 - Raw=69230, Weight=4.1g
+2025-06-08 22:17:46 | INFO     | system:run_parking_system:534 - Weight: 4.1g
+2025-06-08 22:17:47 | DEBUG    | system:read_load_cell:139 - Raw=69182, Weight=3.9g
+2025-06-08 22:17:48 | INFO     | system:run_parking_system:534 - Weight: 3.9g
+2025-06-08 22:17:48 | DEBUG    | system:read_load_cell:139 - Raw=69229, Weight=4.1g
+2025-06-08 22:17:49 | INFO     | system:run_parking_system:534 - Weight: 4.1g
+2025-06-08 22:17:49 | DEBUG    | system:read_load_cell:139 - Raw=69293, Weight=4.5g
+2025-06-08 22:17:50 | INFO     | system:run_parking_system:534 - Weight: 4.5g
+2025-06-08 22:17:51 | DEBUG    | system:read_load_cell:139 - Raw=69286, Weight=4.5g
+2025-06-08 22:17:52 | INFO     | system:run_parking_system:534 - Weight: 4.5g
+2025-06-08 22:17:52 | DEBUG    | system:read_load_cell:139 - Raw=69358, Weight=4.9g
+2025-06-08 22:17:53 | INFO     | system:run_parking_system:534 - Weight: 4.9g
+2025-06-08 22:17:53 | DEBUG    | system:read_load_cell:139 - Raw=69363, Weight=4.9g
+2025-06-08 22:17:54 | INFO     | system:run_parking_system:534 - Weight: 4.9g
+2025-06-08 22:17:55 | DEBUG    | system:read_load_cell:139 - Raw=69216, Weight=4.1g
+2025-06-08 22:17:56 | INFO     | system:run_parking_system:534 - Weight: 4.1g
+2025-06-08 22:17:56 | DEBUG    | system:read_load_cell:139 - Raw=69234, Weight=4.2g
+2025-06-08 22:17:57 | INFO     | system:run_parking_system:534 - Weight: 4.2g
+2025-06-08 22:17:58 | DEBUG    | system:read_load_cell:139 - Raw=69246, Weight=4.2g
+2025-06-08 22:17:59 | INFO     | system:run_parking_system:534 - Weight: 4.2g
+2025-06-08 22:17:59 | DEBUG    | system:read_load_cell:139 - Raw=69225, Weight=4.1g
+2025-06-08 22:18:00 | INFO     | system:run_parking_system:534 - Weight: 4.1g
+2025-06-08 22:18:00 | DEBUG    | system:read_load_cell:139 - Raw=95722, Weight=162.8g
+2025-06-08 22:18:01 | INFO     | system:run_parking_system:534 - Weight: 162.8g
+2025-06-08 22:18:02 | DEBUG    | system:read_load_cell:139 - Raw=95680, Weight=162.5g
+2025-06-08 22:18:03 | INFO     | system:run_parking_system:534 - Weight: 162.5g
+2025-06-08 22:18:03 | DEBUG    | system:read_load_cell:139 - Raw=95708, Weight=162.7g
+2025-06-08 22:18:04 | INFO     | system:run_parking_system:534 - Weight: 162.7g
+2025-06-08 22:18:04 | DEBUG    | system:read_load_cell:139 - Raw=95600, Weight=162.0g
+2025-06-08 22:18:05 | INFO     | system:run_parking_system:534 - Weight: 162.0g
+2025-06-08 22:18:06 | DEBUG    | system:read_load_cell:139 - Raw=95716, Weight=162.7g
+2025-06-08 22:18:07 | INFO     | system:run_parking_system:534 - Weight: 162.7g
+2025-06-08 22:18:07 | DEBUG    | system:read_load_cell:139 - Raw=95854, Weight=163.6g
+2025-06-08 22:18:08 | INFO     | system:run_parking_system:534 - Weight: 163.6g
+2025-06-08 22:18:08 | DEBUG    | system:read_load_cell:139 - Raw=95845, Weight=163.5g
+2025-06-08 22:18:09 | INFO     | system:run_parking_system:534 - Weight: 163.5g
+2025-06-08 22:18:10 | DEBUG    | system:read_load_cell:139 - Raw=95746, Weight=162.9g
+2025-06-08 22:18:11 | INFO     | system:run_parking_system:534 - Weight: 162.9g
+2025-06-08 22:18:11 | DEBUG    | system:read_load_cell:139 - Raw=95659, Weight=162.4g
+2025-06-08 22:18:12 | INFO     | system:run_parking_system:534 - Weight: 162.4g
+2025-06-08 22:18:12 | DEBUG    | system:read_load_cell:139 - Raw=95290, Weight=160.2g
+2025-06-08 22:18:13 | INFO     | system:run_parking_system:534 - Weight: 160.2g
+2025-06-08 22:18:14 | DEBUG    | system:read_load_cell:139 - Raw=94366, Weight=154.7g
+2025-06-08 22:18:15 | INFO     | system:run_parking_system:534 - Weight: 154.7g
+2025-06-08 22:18:15 | DEBUG    | system:read_load_cell:139 - Raw=94514, Weight=155.5g
+2025-06-08 22:18:16 | INFO     | system:run_parking_system:534 - Weight: 155.5g
+2025-06-08 22:18:17 | DEBUG    | system:read_load_cell:139 - Raw=94473, Weight=155.3g
+2025-06-08 22:18:18 | INFO     | system:run_parking_system:534 - Weight: 155.3g
+2025-06-08 22:18:18 | DEBUG    | system:read_load_cell:139 - Raw=94925, Weight=158.0g
+2025-06-08 22:18:19 | INFO     | system:run_parking_system:534 - Weight: 158.0g
+2025-06-08 22:18:19 | DEBUG    | system:read_load_cell:139 - Raw=94909, Weight=157.9g
+2025-06-08 22:18:20 | INFO     | system:run_parking_system:534 - Weight: 157.9g
+2025-06-08 22:18:21 | DEBUG    | system:read_load_cell:139 - Raw=95563, Weight=161.8g
+2025-06-08 22:18:22 | INFO     | system:run_parking_system:534 - Weight: 161.8g
+2025-06-08 22:18:22 | DEBUG    | system:read_load_cell:139 - Raw=94942, Weight=158.1g
+2025-06-08 22:18:23 | INFO     | system:run_parking_system:534 - Weight: 158.1g
+2025-06-08 22:18:23 | DEBUG    | system:read_load_cell:139 - Raw=96065, Weight=164.8g
+2025-06-08 22:18:24 | INFO     | system:run_parking_system:534 - Weight: 164.8g
+2025-06-08 22:18:25 | DEBUG    | system:read_load_cell:139 - Raw=95015, Weight=158.5g
+2025-06-08 22:18:26 | INFO     | system:run_parking_system:534 - Weight: 158.5g
+2025-06-08 22:18:26 | DEBUG    | system:read_load_cell:139 - Raw=96064, Weight=164.8g
+2025-06-08 22:18:27 | INFO     | system:run_parking_system:534 - Weight: 164.8g
+2025-06-08 22:18:27 | DEBUG    | system:read_load_cell:139 - Raw=69491, Weight=5.7g
+2025-06-08 22:18:28 | INFO     | system:run_parking_system:534 - Weight: 5.7g
+2025-06-08 22:18:29 | DEBUG    | system:read_load_cell:139 - Raw=69555, Weight=6.1g
+2025-06-08 22:18:30 | INFO     | system:run_parking_system:534 - Weight: 6.1g
+2025-06-08 22:18:30 | DEBUG    | system:read_load_cell:139 - Raw=91019, Weight=134.6g
+2025-06-08 22:18:31 | INFO     | system:run_parking_system:534 - Weight: 134.6g
+2025-06-08 22:18:31 | DEBUG    | system:read_load_cell:139 - Raw=81296, Weight=76.4g
+2025-06-08 22:18:32 | INFO     | system:run_parking_system:534 - Weight: 76.4g
+2025-06-08 22:18:32 | INFO     | system:run_parking_system:536 - Gate is opening
+2025-06-08 22:18:34 | INFO     | system:run_parking_system:544 - Wait for car to be in position
+2025-06-08 22:18:37 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:19:01 | INFO     | system:read_camera:262 - No persons detected for 50 seconds, exiting...
+2025-06-08 22:19:02 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:19:05 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:19:05 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:19:05 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:19:05 | DEBUG    | system:read_load_cell:139 - Raw=78398, Weight=59.0g
+2025-06-08 22:19:06 | INFO     | system:run_parking_system:534 - Weight: 59.0g
+2025-06-08 22:19:07 | DEBUG    | system:read_load_cell:139 - Raw=78232, Weight=58.0g
+2025-06-08 22:19:08 | INFO     | system:run_parking_system:534 - Weight: 58.0g
+2025-06-08 22:19:08 | DEBUG    | system:read_load_cell:139 - Raw=78190, Weight=57.8g
+2025-06-08 22:19:09 | INFO     | system:run_parking_system:534 - Weight: 57.8g
+2025-06-08 22:19:09 | DEBUG    | system:read_load_cell:139 - Raw=78472, Weight=59.5g
+2025-06-08 22:19:10 | INFO     | system:run_parking_system:534 - Weight: 59.5g
+2025-06-08 22:19:11 | DEBUG    | system:read_load_cell:139 - Raw=78593, Weight=60.2g
+2025-06-08 22:19:12 | INFO     | system:run_parking_system:534 - Weight: 60.2g
+2025-06-08 22:19:12 | INFO     | system:run_parking_system:536 - Gate is opening
+2025-06-08 22:19:14 | INFO     | system:run_parking_system:544 - Wait for car to be in position
+2025-06-08 22:19:33 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:19:37 | INFO     | system:read_camera:262 - No persons detected for 50 seconds, exiting...
+2025-06-08 22:19:38 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:19:40 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:19:40 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:19:40 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:19:41 | DEBUG    | system:read_load_cell:139 - Raw=69467, Weight=5.6g
+2025-06-08 22:19:42 | INFO     | system:run_parking_system:534 - Weight: 5.6g
+2025-06-08 22:19:42 | DEBUG    | system:read_load_cell:139 - Raw=69348, Weight=4.8g
+2025-06-08 22:19:43 | INFO     | system:run_parking_system:534 - Weight: 4.8g
+2025-06-08 22:19:43 | DEBUG    | system:read_load_cell:139 - Raw=60515, Weight=-48.0g
+2025-06-08 22:19:44 | INFO     | system:run_parking_system:534 - Weight: -48.0g
+2025-06-08 22:19:45 | DEBUG    | system:read_load_cell:139 - Raw=59830, Weight=-52.1g
+2025-06-08 22:19:46 | INFO     | system:run_parking_system:534 - Weight: -52.1g
+2025-06-08 22:19:46 | DEBUG    | system:read_load_cell:139 - Raw=59943, Weight=-51.5g
+2025-06-08 22:19:47 | INFO     | system:run_parking_system:534 - Weight: -51.5g
+2025-06-08 22:19:47 | DEBUG    | system:read_load_cell:139 - Raw=59966, Weight=-51.3g
+2025-06-08 22:19:48 | INFO     | system:run_parking_system:534 - Weight: -51.3g
+2025-06-08 22:19:49 | DEBUG    | system:read_load_cell:139 - Raw=59982, Weight=-51.2g
+2025-06-08 22:19:50 | INFO     | system:run_parking_system:534 - Weight: -51.2g
+2025-06-08 22:19:50 | DEBUG    | system:read_load_cell:139 - Raw=59961, Weight=-51.4g
+2025-06-08 22:19:51 | INFO     | system:run_parking_system:534 - Weight: -51.4g
+2025-06-08 22:19:51 | DEBUG    | system:read_load_cell:139 - Raw=59886, Weight=-51.8g
+2025-06-08 22:19:52 | INFO     | system:run_parking_system:534 - Weight: -51.8g
+2025-06-08 22:19:53 | DEBUG    | system:read_load_cell:139 - Raw=60022, Weight=-51.0g
+2025-06-08 22:19:54 | INFO     | system:run_parking_system:534 - Weight: -51.0g
+2025-06-08 22:28:08 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:28:10 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:28:10 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:28:10 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:28:10 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:28:10 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:28:10 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:28:10 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:28:10 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:28:10 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:28:10 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:28:10 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:28:10 | DEBUG    | system:read_load_cell:139 - Raw=69151, Weight=3.7g
+2025-06-08 22:28:11 | INFO     | system:run_parking_system:543 - Weight: 3.7g
+2025-06-08 22:28:12 | DEBUG    | system:read_load_cell:139 - Raw=69307, Weight=4.6g
+2025-06-08 22:28:13 | INFO     | system:run_parking_system:543 - Weight: 4.6g
+2025-06-08 22:28:13 | DEBUG    | system:read_load_cell:139 - Raw=69276, Weight=4.4g
+2025-06-08 22:28:14 | INFO     | system:run_parking_system:543 - Weight: 4.4g
+2025-06-08 22:28:14 | DEBUG    | system:read_load_cell:139 - Raw=69223, Weight=4.1g
+2025-06-08 22:28:15 | INFO     | system:run_parking_system:543 - Weight: 4.1g
+2025-06-08 22:28:16 | DEBUG    | system:read_load_cell:139 - Raw=69238, Weight=4.2g
+2025-06-08 22:28:17 | INFO     | system:run_parking_system:543 - Weight: 4.2g
+2025-06-08 22:28:17 | DEBUG    | system:read_load_cell:139 - Raw=69197, Weight=3.9g
+2025-06-08 22:28:18 | INFO     | system:run_parking_system:543 - Weight: 3.9g
+2025-06-08 22:28:18 | DEBUG    | system:read_load_cell:139 - Raw=74526, Weight=35.9g
+2025-06-08 22:28:19 | INFO     | system:run_parking_system:543 - Weight: 35.9g
+2025-06-08 22:28:20 | DEBUG    | system:read_load_cell:139 - Raw=78306, Weight=58.5g
+2025-06-08 22:28:21 | INFO     | system:run_parking_system:543 - Weight: 58.5g
+2025-06-08 22:28:21 | DEBUG    | system:read_load_cell:139 - Raw=78894, Weight=62.0g
+2025-06-08 22:28:22 | INFO     | system:run_parking_system:543 - Weight: 62.0g
+2025-06-08 22:28:22 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:28:24 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:28:27 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:33:30 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:33:30 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:33:32 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:33:32 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 0
+2025-06-08 22:33:32 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:33:32 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:33:32 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:33:32 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:33:32 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:33:32 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:33:32 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:33:32 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:33:32 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:33:32 | DEBUG    | system:read_load_cell:139 - Raw=60977, Weight=-45.3g
+2025-06-08 22:33:33 | INFO     | system:run_parking_system:543 - Weight: -45.3g
+2025-06-08 22:33:58 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:34:00 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:34:00 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:34:00 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:34:00 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:34:00 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:34:00 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:34:00 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:34:00 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:34:00 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:34:00 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:34:00 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:34:00 | DEBUG    | system:read_load_cell:139 - Raw=69189, Weight=3.9g
+2025-06-08 22:34:01 | INFO     | system:run_parking_system:543 - Weight: 3.9g
+2025-06-08 22:34:01 | DEBUG    | system:read_load_cell:139 - Raw=69188, Weight=3.9g
+2025-06-08 22:34:02 | INFO     | system:run_parking_system:543 - Weight: 3.9g
+2025-06-08 22:34:03 | DEBUG    | system:read_load_cell:139 - Raw=69217, Weight=4.1g
+2025-06-08 22:34:04 | INFO     | system:run_parking_system:543 - Weight: 4.1g
+2025-06-08 22:34:04 | DEBUG    | system:read_load_cell:139 - Raw=69387, Weight=5.1g
+2025-06-08 22:34:05 | INFO     | system:run_parking_system:543 - Weight: 5.1g
+2025-06-08 22:34:06 | DEBUG    | system:read_load_cell:139 - Raw=69282, Weight=4.4g
+2025-06-08 22:34:07 | INFO     | system:run_parking_system:543 - Weight: 4.4g
+2025-06-08 22:34:07 | DEBUG    | system:read_load_cell:139 - Raw=76550, Weight=48.0g
+2025-06-08 22:34:08 | INFO     | system:run_parking_system:543 - Weight: 48.0g
+2025-06-08 22:34:08 | DEBUG    | system:read_load_cell:139 - Raw=82279, Weight=82.3g
+2025-06-08 22:34:09 | INFO     | system:run_parking_system:543 - Weight: 82.3g
+2025-06-08 22:34:09 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:34:11 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:34:14 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:35:06 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:35:06 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:35:08 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:35:08 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 90
+2025-06-08 22:35:08 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:35:08 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:35:08 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 22:35:08 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 22:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 22:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 22:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 22:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 22:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 22:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 22:35:09 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:35:09 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:35:09 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:35:09 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:35:09 | DEBUG    | system:read_load_cell:139 - Raw=82373, Weight=82.8g
+2025-06-08 22:35:10 | INFO     | system:run_parking_system:543 - Weight: 82.8g
+2025-06-08 22:35:10 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:35:12 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:35:15 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:35:22 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:35:22 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:35:24 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:35:24 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 90
+2025-06-08 22:35:24 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:35:25 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:35:25 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 22:35:25 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 22:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 22:35:25 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:35:25 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:35:25 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:35:25 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:35:26 | DEBUG    | system:read_load_cell:139 - Raw=82244, Weight=82.1g
+2025-06-08 22:35:27 | INFO     | system:run_parking_system:543 - Weight: 82.1g
+2025-06-08 22:35:27 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:35:29 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:35:31 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:35:36 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:35:36 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:35:38 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:35:38 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 90
+2025-06-08 22:35:38 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:38:45 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:38:47 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:38:47 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:38:47 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:38:47 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:38:47 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:38:47 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:38:47 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:38:47 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:38:47 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:38:47 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:38:47 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:38:47 | DEBUG    | system:read_load_cell:139 - Raw=68983, Weight=2.7g
+2025-06-08 22:38:48 | INFO     | system:run_parking_system:543 - Weight: 2.7g
+2025-06-08 22:38:49 | DEBUG    | system:read_load_cell:139 - Raw=69017, Weight=2.9g
+2025-06-08 22:38:50 | INFO     | system:run_parking_system:543 - Weight: 2.9g
+2025-06-08 22:38:50 | DEBUG    | system:read_load_cell:139 - Raw=69010, Weight=2.8g
+2025-06-08 22:38:51 | INFO     | system:run_parking_system:543 - Weight: 2.8g
+2025-06-08 22:38:52 | DEBUG    | system:read_load_cell:139 - Raw=69080, Weight=3.2g
+2025-06-08 22:38:53 | INFO     | system:run_parking_system:543 - Weight: 3.2g
+2025-06-08 22:38:53 | DEBUG    | system:read_load_cell:139 - Raw=87000, Weight=110.5g
+2025-06-08 22:38:54 | INFO     | system:run_parking_system:543 - Weight: 110.5g
+2025-06-08 22:38:54 | DEBUG    | system:read_load_cell:139 - Raw=69359, Weight=4.9g
+2025-06-08 22:38:55 | INFO     | system:run_parking_system:543 - Weight: 4.9g
+2025-06-08 22:38:56 | DEBUG    | system:read_load_cell:139 - Raw=77840, Weight=55.7g
+2025-06-08 22:38:57 | INFO     | system:run_parking_system:543 - Weight: 55.7g
+2025-06-08 22:38:57 | DEBUG    | system:read_load_cell:139 - Raw=78543, Weight=59.9g
+2025-06-08 22:38:58 | INFO     | system:run_parking_system:543 - Weight: 59.9g
+2025-06-08 22:38:58 | DEBUG    | system:read_load_cell:139 - Raw=78388, Weight=59.0g
+2025-06-08 22:38:59 | INFO     | system:run_parking_system:543 - Weight: 59.0g
+2025-06-08 22:39:00 | DEBUG    | system:read_load_cell:139 - Raw=79923, Weight=68.2g
+2025-06-08 22:39:01 | INFO     | system:run_parking_system:543 - Weight: 68.2g
+2025-06-08 22:39:01 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:39:03 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:39:05 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:40:04 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:40:04 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:40:06 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:40:06 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 270
+2025-06-08 22:40:06 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:40:06 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:40:06 | DEBUG    | system:rotate_degrees:394 - Rotating 270° at 60 RPM (1200 steps)
+2025-06-08 22:40:06 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:369 - Moving 1200 steps clockwise
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 22:40:06 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 22:40:07 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 22:40:07 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:40:07 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:40:07 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:40:07 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:40:07 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 22:42:30 | INFO     | system:run_parking_system:518 - GPIO setup complete
+2025-06-08 22:42:32 | INFO     | system:run_parking_system:520 - Load cell initialized
+2025-06-08 22:42:32 | INFO     | system:run_parking_system:521 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:42:32 | INFO     | system:run_parking_system:523 - Camera pipeline created
+2025-06-08 22:42:32 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:42:32 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:42:32 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:42:32 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:32 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:32 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:32 | INFO     | system:run_parking_system:526 - Stepper motors initialized and enabled
+2025-06-08 22:42:32 | INFO     | system:run_parking_system:528 - All systems initialized
+2025-06-08 22:42:33 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:33 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:33 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:35 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:35 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:35 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:38 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:38 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:38 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:40 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:40 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:40 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:43 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:43 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:43 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:45 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:45 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:45 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:48 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:48 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:48 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:50 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:50 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:50 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:53 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:53 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:53 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:55 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:55 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:55 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:42:58 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:42:58 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:42:58 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:43:00 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:43:00 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:00 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:43:03 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:43:03 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:03 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:43:05 | DEBUG    | system:rotate_degrees:395 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:43:05 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:05 | DEBUG    | system:rotate_steps:370 - Moving 0 steps clockwise
+2025-06-08 22:43:57 | INFO     | system:run_parking_system:518 - GPIO setup complete
+2025-06-08 22:43:59 | INFO     | system:run_parking_system:520 - Load cell initialized
+2025-06-08 22:43:59 | INFO     | system:run_parking_system:521 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:43:59 | INFO     | system:run_parking_system:523 - Camera pipeline created
+2025-06-08 22:43:59 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:43:59 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:43:59 | INFO     | system:__init__:325 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:43:59 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:59 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:59 | DEBUG    | system:enable:330 - Motor enabled
+2025-06-08 22:43:59 | INFO     | system:run_parking_system:526 - Stepper motors initialized and enabled
+2025-06-08 22:43:59 | INFO     | system:run_parking_system:528 - All systems initialized
+2025-06-08 22:43:59 | DEBUG    | system:read_load_cell:139 - Raw=65694, Weight=-17.0g
+2025-06-08 22:44:00 | INFO     | system:run_parking_system:544 - Weight: -17.0g
+2025-06-08 22:44:02 | DEBUG    | system:read_load_cell:139 - Raw=65888, Weight=-15.9g
+2025-06-08 22:44:03 | INFO     | system:run_parking_system:544 - Weight: -15.9g
+2025-06-08 22:44:03 | DEBUG    | system:read_load_cell:139 - Raw=66021, Weight=-15.1g
+2025-06-08 22:44:04 | INFO     | system:run_parking_system:544 - Weight: -15.1g
+2025-06-08 22:44:04 | DEBUG    | system:read_load_cell:139 - Raw=69070, Weight=3.2g
+2025-06-08 22:44:05 | INFO     | system:run_parking_system:544 - Weight: 3.2g
+2025-06-08 22:44:06 | DEBUG    | system:read_load_cell:139 - Raw=71499, Weight=17.7g
+2025-06-08 22:44:07 | INFO     | system:run_parking_system:544 - Weight: 17.7g
+2025-06-08 22:44:07 | DEBUG    | system:read_load_cell:139 - Raw=71698, Weight=18.9g
+2025-06-08 22:44:08 | INFO     | system:run_parking_system:544 - Weight: 18.9g
+2025-06-08 22:44:08 | DEBUG    | system:read_load_cell:139 - Raw=71832, Weight=19.7g
+2025-06-08 22:44:09 | INFO     | system:run_parking_system:544 - Weight: 19.7g
+2025-06-08 22:44:10 | DEBUG    | system:read_load_cell:139 - Raw=71829, Weight=19.7g
+2025-06-08 22:44:11 | INFO     | system:run_parking_system:544 - Weight: 19.7g
+2025-06-08 22:44:11 | DEBUG    | system:read_load_cell:139 - Raw=71159, Weight=15.7g
+2025-06-08 22:44:12 | INFO     | system:run_parking_system:544 - Weight: 15.7g
+2025-06-08 22:44:12 | DEBUG    | system:read_load_cell:139 - Raw=70958, Weight=14.5g
+2025-06-08 22:44:13 | INFO     | system:run_parking_system:544 - Weight: 14.5g
+2025-06-08 22:44:14 | DEBUG    | system:read_load_cell:139 - Raw=71020, Weight=14.9g
+2025-06-08 22:44:15 | INFO     | system:run_parking_system:544 - Weight: 14.9g
+2025-06-08 22:44:15 | DEBUG    | system:read_load_cell:139 - Raw=71412, Weight=17.2g
+2025-06-08 22:44:16 | INFO     | system:run_parking_system:544 - Weight: 17.2g
+2025-06-08 22:44:17 | DEBUG    | system:read_load_cell:139 - Raw=76669, Weight=48.7g
+2025-06-08 22:44:18 | INFO     | system:run_parking_system:544 - Weight: 48.7g
+2025-06-08 22:44:18 | DEBUG    | system:read_load_cell:139 - Raw=87789, Weight=115.3g
+2025-06-08 22:44:19 | INFO     | system:run_parking_system:544 - Weight: 115.3g
+2025-06-08 22:44:19 | DEBUG    | system:read_load_cell:139 - Raw=82769, Weight=85.2g
+2025-06-08 22:44:20 | INFO     | system:run_parking_system:544 - Weight: 85.2g
+2025-06-08 22:44:20 | INFO     | system:run_parking_system:546 - Gate is opening
+2025-06-08 22:44:22 | INFO     | system:run_parking_system:554 - Wait for car to be in position
+2025-06-08 22:44:22 | INFO     | system:read_ir:286 - ir1_state=1, ir2_state=1
+2025-06-08 22:44:25 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:44:35 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:44:35 | INFO     | system:run_parking_system:570 - Closing the gate
+2025-06-08 22:44:37 | INFO     | system:run_parking_system:578 - Start parking the car
+2025-06-08 22:44:37 | INFO     | system:park_in_place:428 - Park car at floot 100 and angle 0
+2025-06-08 22:44:37 | INFO     | system:park_in_place:429 - Moving motor 1 up
+2025-06-08 22:45:27 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:45:29 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:45:29 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:45:29 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:45:29 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:45:29 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:45:29 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:45:29 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:45:29 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:45:29 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:45:29 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:45:29 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:45:30 | DEBUG    | system:read_load_cell:139 - Raw=69211, Weight=4.0g
+2025-06-08 22:45:31 | INFO     | system:run_parking_system:543 - Weight: 4.0g
+2025-06-08 22:45:31 | DEBUG    | system:read_load_cell:139 - Raw=69250, Weight=4.3g
+2025-06-08 22:45:32 | INFO     | system:run_parking_system:543 - Weight: 4.3g
+2025-06-08 22:45:32 | DEBUG    | system:read_load_cell:139 - Raw=69299, Weight=4.6g
+2025-06-08 22:45:33 | INFO     | system:run_parking_system:543 - Weight: 4.6g
+2025-06-08 22:45:34 | DEBUG    | system:read_load_cell:139 - Raw=74151, Weight=33.6g
+2025-06-08 22:45:35 | INFO     | system:run_parking_system:543 - Weight: 33.6g
+2025-06-08 22:45:35 | DEBUG    | system:read_load_cell:139 - Raw=74517, Weight=35.8g
+2025-06-08 22:45:36 | INFO     | system:run_parking_system:543 - Weight: 35.8g
+2025-06-08 22:45:36 | DEBUG    | system:read_load_cell:139 - Raw=74376, Weight=35.0g
+2025-06-08 22:45:37 | INFO     | system:run_parking_system:543 - Weight: 35.0g
+2025-06-08 22:45:38 | DEBUG    | system:read_load_cell:139 - Raw=74331, Weight=34.7g
+2025-06-08 22:45:39 | INFO     | system:run_parking_system:543 - Weight: 34.7g
+2025-06-08 22:45:39 | DEBUG    | system:read_load_cell:139 - Raw=74418, Weight=35.2g
+2025-06-08 22:45:40 | INFO     | system:run_parking_system:543 - Weight: 35.2g
+2025-06-08 22:45:41 | DEBUG    | system:read_load_cell:139 - Raw=74379, Weight=35.0g
+2025-06-08 22:45:42 | INFO     | system:run_parking_system:543 - Weight: 35.0g
+2025-06-08 22:45:42 | DEBUG    | system:read_load_cell:139 - Raw=63986, Weight=-27.3g
+2025-06-08 22:45:43 | INFO     | system:run_parking_system:543 - Weight: -27.3g
+2025-06-08 22:45:43 | DEBUG    | system:read_load_cell:139 - Raw=74685, Weight=36.8g
+2025-06-08 22:45:44 | INFO     | system:run_parking_system:543 - Weight: 36.8g
+2025-06-08 22:45:45 | DEBUG    | system:read_load_cell:139 - Raw=74651, Weight=36.6g
+2025-06-08 22:45:46 | INFO     | system:run_parking_system:543 - Weight: 36.6g
+2025-06-08 22:45:46 | DEBUG    | system:read_load_cell:139 - Raw=74666, Weight=36.7g
+2025-06-08 22:45:47 | INFO     | system:run_parking_system:543 - Weight: 36.7g
+2025-06-08 22:45:47 | DEBUG    | system:read_load_cell:139 - Raw=74750, Weight=37.2g
+2025-06-08 22:45:48 | INFO     | system:run_parking_system:543 - Weight: 37.2g
+2025-06-08 22:45:49 | DEBUG    | system:read_load_cell:139 - Raw=74730, Weight=37.1g
+2025-06-08 22:45:50 | INFO     | system:run_parking_system:543 - Weight: 37.1g
+2025-06-08 22:45:50 | DEBUG    | system:read_load_cell:139 - Raw=49708, Weight=-112.8g
+2025-06-08 22:45:51 | INFO     | system:run_parking_system:543 - Weight: -112.8g
+2025-06-08 22:45:51 | DEBUG    | system:read_load_cell:139 - Raw=59309, Weight=-55.3g
+2025-06-08 22:45:52 | INFO     | system:run_parking_system:543 - Weight: -55.3g
+2025-06-08 22:45:53 | DEBUG    | system:read_load_cell:139 - Raw=79915, Weight=68.1g
+2025-06-08 22:45:54 | INFO     | system:run_parking_system:543 - Weight: 68.1g
+2025-06-08 22:45:54 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:45:56 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:46:02 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:46:34 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:46:34 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:46:36 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:46:36 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 0
+2025-06-08 22:46:36 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:46:36 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:46:36 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:46:36 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:46:36 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:46:36 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:46:36 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:46:36 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:46:36 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:46:36 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 22:48:15 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:48:17 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:48:17 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:48:17 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:48:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:48:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:48:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:48:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:48:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:48:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:48:17 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:48:17 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:48:17 | DEBUG    | system:read_load_cell:139 - Raw=68445, Weight=-0.6g
+2025-06-08 22:48:18 | INFO     | system:run_parking_system:543 - Weight: -0.6g
+2025-06-08 22:48:18 | DEBUG    | system:read_load_cell:139 - Raw=68464, Weight=-0.4g
+2025-06-08 22:48:19 | INFO     | system:run_parking_system:543 - Weight: -0.4g
+2025-06-08 22:48:20 | DEBUG    | system:read_load_cell:139 - Raw=68408, Weight=-0.8g
+2025-06-08 22:48:21 | INFO     | system:run_parking_system:543 - Weight: -0.8g
+2025-06-08 22:48:21 | DEBUG    | system:read_load_cell:139 - Raw=68421, Weight=-0.7g
+2025-06-08 22:48:22 | INFO     | system:run_parking_system:543 - Weight: -0.7g
+2025-06-08 22:48:22 | DEBUG    | system:read_load_cell:139 - Raw=68514, Weight=-0.1g
+2025-06-08 22:48:23 | INFO     | system:run_parking_system:543 - Weight: -0.1g
+2025-06-08 22:48:24 | DEBUG    | system:read_load_cell:139 - Raw=79075, Weight=63.1g
+2025-06-08 22:48:25 | INFO     | system:run_parking_system:543 - Weight: 63.1g
+2025-06-08 22:48:25 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:48:27 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:48:32 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:50:15 | INFO     | system:run_parking_system:517 - GPIO setup complete
+2025-06-08 22:50:17 | INFO     | system:run_parking_system:519 - Load cell initialized
+2025-06-08 22:50:17 | INFO     | system:run_parking_system:520 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:50:17 | INFO     | system:run_parking_system:522 - Camera pipeline created
+2025-06-08 22:50:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:50:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:50:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:50:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:50:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:50:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:50:17 | INFO     | system:run_parking_system:525 - Stepper motors initialized and enabled
+2025-06-08 22:50:17 | INFO     | system:run_parking_system:527 - All systems initialized
+2025-06-08 22:50:18 | DEBUG    | system:read_load_cell:139 - Raw=58745, Weight=-58.6g
+2025-06-08 22:50:19 | INFO     | system:run_parking_system:543 - Weight: -58.6g
+2025-06-08 22:50:19 | DEBUG    | system:read_load_cell:139 - Raw=58793, Weight=-58.4g
+2025-06-08 22:50:20 | INFO     | system:run_parking_system:543 - Weight: -58.4g
+2025-06-08 22:50:21 | DEBUG    | system:read_load_cell:139 - Raw=58844, Weight=-58.1g
+2025-06-08 22:50:22 | INFO     | system:run_parking_system:543 - Weight: -58.1g
+2025-06-08 22:50:22 | DEBUG    | system:read_load_cell:139 - Raw=59148, Weight=-56.2g
+2025-06-08 22:50:23 | INFO     | system:run_parking_system:543 - Weight: -56.2g
+2025-06-08 22:50:23 | DEBUG    | system:read_load_cell:139 - Raw=66090, Weight=-14.7g
+2025-06-08 22:50:24 | INFO     | system:run_parking_system:543 - Weight: -14.7g
+2025-06-08 22:50:25 | DEBUG    | system:read_load_cell:139 - Raw=68507, Weight=-0.2g
+2025-06-08 22:50:26 | INFO     | system:run_parking_system:543 - Weight: -0.2g
+2025-06-08 22:50:26 | DEBUG    | system:read_load_cell:139 - Raw=81784, Weight=79.3g
+2025-06-08 22:50:27 | INFO     | system:run_parking_system:543 - Weight: 79.3g
+2025-06-08 22:50:27 | INFO     | system:run_parking_system:545 - Gate is opening
+2025-06-08 22:50:29 | INFO     | system:run_parking_system:553 - Wait for car to be in position
+2025-06-08 22:50:33 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:51:22 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:51:22 | INFO     | system:run_parking_system:569 - Closing the gate
+2025-06-08 22:51:24 | INFO     | system:run_parking_system:577 - Start parking the car
+2025-06-08 22:51:24 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 0
+2025-06-08 22:51:24 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:51:24 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:51:24 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 60 RPM (0 steps)
+2025-06-08 22:51:24 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:51:24 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:51:24 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:51:24 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:51:24 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:51:25 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:51:25 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 22:58:18 | INFO     | system:run_parking_system:514 - GPIO setup complete
+2025-06-08 22:58:20 | INFO     | system:run_parking_system:516 - Load cell initialized
+2025-06-08 22:58:20 | INFO     | system:run_parking_system:517 - Reading weights... (Ctrl+C to stop)
+2025-06-08 22:58:20 | INFO     | system:run_parking_system:519 - Camera pipeline created
+2025-06-08 22:58:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:58:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:58:20 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 22:58:20 | INFO     | system:run_parking_system:522 - Stepper motors initialized and enabled
+2025-06-08 22:58:20 | INFO     | system:run_parking_system:524 - All systems initialized
+2025-06-08 22:58:21 | DEBUG    | system:read_load_cell:139 - Raw=68510, Weight=-0.2g
+2025-06-08 22:58:22 | INFO     | system:run_parking_system:540 - Weight: -0.2g
+2025-06-08 22:58:23 | DEBUG    | system:read_load_cell:139 - Raw=68471, Weight=-0.4g
+2025-06-08 22:58:24 | INFO     | system:run_parking_system:540 - Weight: -0.4g
+2025-06-08 22:58:24 | DEBUG    | system:read_load_cell:139 - Raw=68462, Weight=-0.5g
+2025-06-08 22:58:25 | INFO     | system:run_parking_system:540 - Weight: -0.5g
+2025-06-08 22:58:25 | DEBUG    | system:read_load_cell:139 - Raw=68458, Weight=-0.5g
+2025-06-08 22:58:26 | INFO     | system:run_parking_system:540 - Weight: -0.5g
+2025-06-08 22:58:27 | DEBUG    | system:read_load_cell:139 - Raw=75907, Weight=44.1g
+2025-06-08 22:58:28 | INFO     | system:run_parking_system:540 - Weight: 44.1g
+2025-06-08 22:58:28 | DEBUG    | system:read_load_cell:139 - Raw=77215, Weight=52.0g
+2025-06-08 22:58:29 | INFO     | system:run_parking_system:540 - Weight: 52.0g
+2025-06-08 22:58:29 | DEBUG    | system:read_load_cell:139 - Raw=76934, Weight=50.3g
+2025-06-08 22:58:30 | INFO     | system:run_parking_system:540 - Weight: 50.3g
+2025-06-08 22:58:31 | DEBUG    | system:read_load_cell:139 - Raw=78499, Weight=59.6g
+2025-06-08 22:58:32 | INFO     | system:run_parking_system:540 - Weight: 59.6g
+2025-06-08 22:58:32 | DEBUG    | system:read_load_cell:139 - Raw=79478, Weight=65.5g
+2025-06-08 22:58:33 | INFO     | system:run_parking_system:540 - Weight: 65.5g
+2025-06-08 22:58:33 | INFO     | system:run_parking_system:542 - Gate is opening
+2025-06-08 22:58:35 | INFO     | system:run_parking_system:550 - Wait for car to be in position
+2025-06-08 22:58:39 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 22:59:21 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 22:59:21 | INFO     | system:run_parking_system:566 - Closing the gate
+2025-06-08 22:59:23 | INFO     | system:run_parking_system:574 - Start parking the car
+2025-06-08 22:59:23 | INFO     | system:park_in_place:427 - Park car at floot 100 and angle 0
+2025-06-08 22:59:23 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 22:59:23 | INFO     | system:park_in_place:435 - Rotate motor 2
+2025-06-08 22:59:23 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 30 RPM (0 steps)
+2025-06-08 22:59:23 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 22:59:23 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 22:59:23 | INFO     | system:park_in_place:438 - Moving motor 3 forward
+2025-06-08 22:59:23 | INFO     | system:park_in_place:443 - Moving motor 1 down
+2025-06-08 22:59:23 | INFO     | system:park_in_place:448 - Moving motor 3 backward
+2025-06-08 22:59:23 | INFO     | system:park_in_place:454 - Moving motor 1 down
+2025-06-08 22:59:23 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:12:10 | INFO     | system:run_parking_system:482 - GPIO setup complete
+2025-06-08 23:12:12 | INFO     | system:run_parking_system:484 - Load cell initialized
+2025-06-08 23:12:12 | INFO     | system:run_parking_system:485 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:12:12 | INFO     | system:run_parking_system:487 - Camera pipeline created
+2025-06-08 23:12:12 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:12:12 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:12:12 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:12:12 | INFO     | system:run_parking_system:490 - Stepper motors initialized and enabled
+2025-06-08 23:12:12 | INFO     | system:run_parking_system:492 - All systems initialized
+2025-06-08 23:12:14 | DEBUG    | system:read_load_cell:139 - Raw=68466, Weight=-0.4g
+2025-06-08 23:12:15 | INFO     | system:run_parking_system:508 - Weight: -0.4g
+2025-06-08 23:12:15 | DEBUG    | system:read_load_cell:139 - Raw=75298, Weight=40.5g
+2025-06-08 23:12:16 | INFO     | system:run_parking_system:508 - Weight: 40.5g
+2025-06-08 23:12:16 | DEBUG    | system:read_load_cell:139 - Raw=78098, Weight=57.2g
+2025-06-08 23:12:17 | INFO     | system:run_parking_system:508 - Weight: 57.2g
+2025-06-08 23:12:18 | DEBUG    | system:read_load_cell:139 - Raw=78070, Weight=57.1g
+2025-06-08 23:12:19 | INFO     | system:run_parking_system:508 - Weight: 57.1g
+2025-06-08 23:12:19 | DEBUG    | system:read_load_cell:139 - Raw=78318, Weight=58.6g
+2025-06-08 23:12:20 | INFO     | system:run_parking_system:508 - Weight: 58.6g
+2025-06-08 23:12:20 | DEBUG    | system:read_load_cell:139 - Raw=78037, Weight=56.9g
+2025-06-08 23:12:21 | INFO     | system:run_parking_system:508 - Weight: 56.9g
+2025-06-08 23:12:22 | DEBUG    | system:read_load_cell:139 - Raw=78234, Weight=58.1g
+2025-06-08 23:12:23 | INFO     | system:run_parking_system:508 - Weight: 58.1g
+2025-06-08 23:12:23 | DEBUG    | system:read_load_cell:139 - Raw=78439, Weight=59.3g
+2025-06-08 23:12:24 | INFO     | system:run_parking_system:508 - Weight: 59.3g
+2025-06-08 23:12:24 | DEBUG    | system:read_load_cell:139 - Raw=78438, Weight=59.3g
+2025-06-08 23:12:25 | INFO     | system:run_parking_system:508 - Weight: 59.3g
+2025-06-08 23:12:26 | DEBUG    | system:read_load_cell:139 - Raw=78643, Weight=60.5g
+2025-06-08 23:12:27 | INFO     | system:run_parking_system:508 - Weight: 60.5g
+2025-06-08 23:12:27 | INFO     | system:run_parking_system:510 - Gate is opening
+2025-06-08 23:12:29 | INFO     | system:run_parking_system:518 - Wait for car to be in position
+2025-06-08 23:12:32 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 23:13:12 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 23:13:12 | INFO     | system:run_parking_system:534 - Closing the gate
+2025-06-08 23:13:14 | INFO     | system:run_parking_system:542 - Start parking the car
+2025-06-08 23:13:14 | INFO     | system:park_in_place:427 - Park car at floot 300 and angle 0
+2025-06-08 23:13:14 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 23:13:14 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:14 | DEBUG    | system:rotate_steps:369 - Moving 305 steps clockwise
+2025-06-08 23:13:14 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:13:14 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:13:14 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:13:14 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 39%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 49%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 59%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 69%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 79%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 89%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 98%
+2025-06-08 23:13:15 | INFO     | system:park_in_place:430 - Rotate motor 2
+2025-06-08 23:13:15 | DEBUG    | system:rotate_degrees:394 - Rotating 0° at 30 RPM (0 steps)
+2025-06-08 23:13:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:369 - Moving 0 steps clockwise
+2025-06-08 23:13:15 | INFO     | system:park_in_place:432 - Moving motor 3 forward
+2025-06-08 23:13:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:369 - Moving 10 steps clockwise
+2025-06-08 23:13:15 | INFO     | system:park_in_place:434 - Moving motor 1 down
+2025-06-08 23:13:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:369 - Moving 10 steps counter-clockwise
+2025-06-08 23:13:15 | INFO     | system:park_in_place:436 - Moving motor 3 backward
+2025-06-08 23:13:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:369 - Moving 10 steps counter-clockwise
+2025-06-08 23:13:15 | INFO     | system:park_in_place:438 - Moving motor 1 down
+2025-06-08 23:13:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:369 - Moving 295 steps counter-clockwise
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 29%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 39%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 49%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 59%
+2025-06-08 23:13:15 | DEBUG    | system:rotate_steps:378 - Progress: 69%
+2025-06-08 23:13:16 | DEBUG    | system:rotate_steps:378 - Progress: 79%
+2025-06-08 23:13:16 | DEBUG    | system:rotate_steps:378 - Progress: 88%
+2025-06-08 23:13:16 | DEBUG    | system:rotate_steps:378 - Progress: 98%
+2025-06-08 23:13:16 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:17:20 | INFO     | system:run_parking_system:482 - GPIO setup complete
+2025-06-08 23:17:22 | INFO     | system:run_parking_system:484 - Load cell initialized
+2025-06-08 23:17:22 | INFO     | system:run_parking_system:485 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:17:22 | INFO     | system:run_parking_system:487 - Camera pipeline created
+2025-06-08 23:17:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:17:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:17:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:17:22 | INFO     | system:run_parking_system:490 - Stepper motors initialized and enabled
+2025-06-08 23:17:22 | INFO     | system:run_parking_system:492 - All systems initialized
+2025-06-08 23:17:22 | DEBUG    | system:read_load_cell:139 - Raw=59442, Weight=-54.5g
+2025-06-08 23:17:23 | INFO     | system:run_parking_system:508 - Weight: -54.5g
+2025-06-08 23:17:24 | DEBUG    | system:read_load_cell:139 - Raw=59394, Weight=-54.8g
+2025-06-08 23:17:25 | INFO     | system:run_parking_system:508 - Weight: -54.8g
+2025-06-08 23:17:25 | DEBUG    | system:read_load_cell:139 - Raw=59439, Weight=-54.5g
+2025-06-08 23:17:26 | INFO     | system:run_parking_system:508 - Weight: -54.5g
+2025-06-08 23:17:26 | DEBUG    | system:read_load_cell:139 - Raw=59484, Weight=-54.2g
+2025-06-08 23:17:27 | INFO     | system:run_parking_system:508 - Weight: -54.2g
+2025-06-08 23:17:28 | DEBUG    | system:read_load_cell:139 - Raw=59487, Weight=-54.2g
+2025-06-08 23:17:29 | INFO     | system:run_parking_system:508 - Weight: -54.2g
+2025-06-08 23:17:29 | DEBUG    | system:read_load_cell:139 - Raw=59347, Weight=-55.0g
+2025-06-08 23:17:30 | INFO     | system:run_parking_system:508 - Weight: -55.0g
+2025-06-08 23:17:31 | DEBUG    | system:read_load_cell:139 - Raw=59482, Weight=-54.2g
+2025-06-08 23:17:32 | INFO     | system:run_parking_system:508 - Weight: -54.2g
+2025-06-08 23:17:32 | DEBUG    | system:read_load_cell:139 - Raw=59258, Weight=-55.6g
+2025-06-08 23:17:33 | INFO     | system:run_parking_system:508 - Weight: -55.6g
+2025-06-08 23:17:33 | DEBUG    | system:read_load_cell:139 - Raw=59374, Weight=-54.9g
+2025-06-08 23:17:34 | INFO     | system:run_parking_system:508 - Weight: -54.9g
+2025-06-08 23:17:35 | DEBUG    | system:read_load_cell:139 - Raw=60954, Weight=-45.4g
+2025-06-08 23:17:36 | INFO     | system:run_parking_system:508 - Weight: -45.4g
+2025-06-08 23:17:36 | DEBUG    | system:read_load_cell:139 - Raw=68444, Weight=-0.6g
+2025-06-08 23:17:37 | INFO     | system:run_parking_system:508 - Weight: -0.6g
+2025-06-08 23:17:37 | DEBUG    | system:read_load_cell:139 - Raw=68457, Weight=-0.5g
+2025-06-08 23:17:38 | INFO     | system:run_parking_system:508 - Weight: -0.5g
+2025-06-08 23:17:39 | DEBUG    | system:read_load_cell:139 - Raw=70482, Weight=11.6g
+2025-06-08 23:17:40 | INFO     | system:run_parking_system:508 - Weight: 11.6g
+2025-06-08 23:17:40 | DEBUG    | system:read_load_cell:139 - Raw=75838, Weight=43.7g
+2025-06-08 23:17:41 | INFO     | system:run_parking_system:508 - Weight: 43.7g
+2025-06-08 23:17:41 | DEBUG    | system:read_load_cell:139 - Raw=75878, Weight=43.9g
+2025-06-08 23:17:42 | INFO     | system:run_parking_system:508 - Weight: 43.9g
+2025-06-08 23:17:43 | DEBUG    | system:read_load_cell:139 - Raw=75932, Weight=44.3g
+2025-06-08 23:17:44 | INFO     | system:run_parking_system:508 - Weight: 44.3g
+2025-06-08 23:17:44 | DEBUG    | system:read_load_cell:139 - Raw=75801, Weight=43.5g
+2025-06-08 23:17:45 | INFO     | system:run_parking_system:508 - Weight: 43.5g
+2025-06-08 23:17:46 | DEBUG    | system:read_load_cell:139 - Raw=75884, Weight=44.0g
+2025-06-08 23:17:47 | INFO     | system:run_parking_system:508 - Weight: 44.0g
+2025-06-08 23:17:48 | DEBUG    | system:read_load_cell:139 - Raw=76490, Weight=47.6g
+2025-06-08 23:17:49 | INFO     | system:run_parking_system:508 - Weight: 47.6g
+2025-06-08 23:17:49 | DEBUG    | system:read_load_cell:139 - Raw=76357, Weight=46.8g
+2025-06-08 23:17:50 | INFO     | system:run_parking_system:508 - Weight: 46.8g
+2025-06-08 23:17:52 | DEBUG    | system:read_load_cell:139 - Raw=76304, Weight=46.5g
+2025-06-08 23:17:53 | INFO     | system:run_parking_system:508 - Weight: 46.5g
+2025-06-08 23:17:54 | DEBUG    | system:read_load_cell:139 - Raw=76343, Weight=46.7g
+2025-06-08 23:17:55 | INFO     | system:run_parking_system:508 - Weight: 46.7g
+2025-06-08 23:17:55 | DEBUG    | system:read_load_cell:139 - Raw=76353, Weight=46.8g
+2025-06-08 23:17:56 | INFO     | system:run_parking_system:508 - Weight: 46.8g
+2025-06-08 23:17:57 | DEBUG    | system:read_load_cell:139 - Raw=52592, Weight=-95.5g
+2025-06-08 23:17:58 | INFO     | system:run_parking_system:508 - Weight: -95.5g
+2025-06-08 23:17:58 | DEBUG    | system:read_load_cell:139 - Raw=76181, Weight=45.8g
+2025-06-08 23:17:59 | INFO     | system:run_parking_system:508 - Weight: 45.8g
+2025-06-08 23:17:59 | DEBUG    | system:read_load_cell:139 - Raw=78047, Weight=56.9g
+2025-06-08 23:18:00 | INFO     | system:run_parking_system:508 - Weight: 56.9g
+2025-06-08 23:18:01 | DEBUG    | system:read_load_cell:139 - Raw=78156, Weight=57.6g
+2025-06-08 23:18:02 | INFO     | system:run_parking_system:508 - Weight: 57.6g
+2025-06-08 23:18:02 | DEBUG    | system:read_load_cell:139 - Raw=78180, Weight=57.7g
+2025-06-08 23:18:03 | INFO     | system:run_parking_system:508 - Weight: 57.7g
+2025-06-08 23:18:03 | DEBUG    | system:read_load_cell:139 - Raw=78249, Weight=58.1g
+2025-06-08 23:18:04 | INFO     | system:run_parking_system:508 - Weight: 58.1g
+2025-06-08 23:18:05 | DEBUG    | system:read_load_cell:139 - Raw=78263, Weight=58.2g
+2025-06-08 23:18:06 | INFO     | system:run_parking_system:508 - Weight: 58.2g
+2025-06-08 23:18:06 | DEBUG    | system:read_load_cell:139 - Raw=78143, Weight=57.5g
+2025-06-08 23:18:07 | INFO     | system:run_parking_system:508 - Weight: 57.5g
+2025-06-08 23:18:07 | DEBUG    | system:read_load_cell:139 - Raw=78182, Weight=57.7g
+2025-06-08 23:18:08 | INFO     | system:run_parking_system:508 - Weight: 57.7g
+2025-06-08 23:18:09 | DEBUG    | system:read_load_cell:139 - Raw=78231, Weight=58.0g
+2025-06-08 23:18:10 | INFO     | system:run_parking_system:508 - Weight: 58.0g
+2025-06-08 23:18:10 | DEBUG    | system:read_load_cell:139 - Raw=78223, Weight=58.0g
+2025-06-08 23:18:11 | INFO     | system:run_parking_system:508 - Weight: 58.0g
+2025-06-08 23:18:11 | DEBUG    | system:read_load_cell:139 - Raw=78311, Weight=58.5g
+2025-06-08 23:18:12 | INFO     | system:run_parking_system:508 - Weight: 58.5g
+2025-06-08 23:18:13 | DEBUG    | system:read_load_cell:139 - Raw=78243, Weight=58.1g
+2025-06-08 23:18:14 | INFO     | system:run_parking_system:508 - Weight: 58.1g
+2025-06-08 23:18:14 | DEBUG    | system:read_load_cell:139 - Raw=78319, Weight=58.6g
+2025-06-08 23:18:15 | INFO     | system:run_parking_system:508 - Weight: 58.6g
+2025-06-08 23:18:16 | DEBUG    | system:read_load_cell:139 - Raw=78002, Weight=56.7g
+2025-06-08 23:18:17 | INFO     | system:run_parking_system:508 - Weight: 56.7g
+2025-06-08 23:18:17 | DEBUG    | system:read_load_cell:139 - Raw=77919, Weight=56.2g
+2025-06-08 23:18:18 | INFO     | system:run_parking_system:508 - Weight: 56.2g
+2025-06-08 23:18:18 | DEBUG    | system:read_load_cell:139 - Raw=72526, Weight=23.9g
+2025-06-08 23:18:19 | INFO     | system:run_parking_system:508 - Weight: 23.9g
+2025-06-08 23:18:20 | DEBUG    | system:read_load_cell:139 - Raw=81051, Weight=74.9g
+2025-06-08 23:18:21 | INFO     | system:run_parking_system:508 - Weight: 74.9g
+2025-06-08 23:18:21 | INFO     | system:run_parking_system:510 - Gate is opening
+2025-06-08 23:18:23 | INFO     | system:run_parking_system:518 - Wait for car to be in position
+2025-06-08 23:18:29 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 23:19:11 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 23:19:11 | INFO     | system:run_parking_system:534 - Closing the gate
+2025-06-08 23:19:13 | INFO     | system:run_parking_system:542 - Start parking the car
+2025-06-08 23:19:13 | INFO     | system:park_in_place:427 - Park car at floot 600 and angle 180
+2025-06-08 23:19:13 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 23:19:13 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:369 - Moving 700 steps clockwise
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:13 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:14 | INFO     | system:park_in_place:430 - Rotate motor 2
+2025-06-08 23:19:14 | DEBUG    | system:rotate_degrees:394 - Rotating 180° at 30 RPM (800 steps)
+2025-06-08 23:19:14 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:369 - Moving 800 steps clockwise
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:14 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:15 | INFO     | system:park_in_place:432 - Moving motor 3 forward
+2025-06-08 23:19:15 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:19:15 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:16 | INFO     | system:park_in_place:434 - Moving motor 1 down
+2025-06-08 23:19:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:369 - Moving 200 steps counter-clockwise
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:16 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:17 | INFO     | system:park_in_place:436 - Moving motor 3 backward
+2025-06-08 23:19:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:369 - Moving 400 steps counter-clockwise
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:17 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:18 | INFO     | system:park_in_place:438 - Moving motor 1 down
+2025-06-08 23:19:18 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:369 - Moving 500 steps counter-clockwise
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:19:18 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:19:19 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:19:19 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:19:19 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:23:02 | INFO     | system:run_parking_system:482 - GPIO setup complete
+2025-06-08 23:23:04 | INFO     | system:run_parking_system:484 - Load cell initialized
+2025-06-08 23:23:04 | INFO     | system:run_parking_system:485 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:23:04 | INFO     | system:run_parking_system:487 - Camera pipeline created
+2025-06-08 23:23:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:23:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:23:04 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:23:04 | INFO     | system:run_parking_system:490 - Stepper motors initialized and enabled
+2025-06-08 23:23:04 | INFO     | system:run_parking_system:492 - All systems initialized
+2025-06-08 23:23:04 | DEBUG    | system:read_load_cell:139 - Raw=61176, Weight=-44.1g
+2025-06-08 23:23:05 | INFO     | system:run_parking_system:508 - Weight: -44.1g
+2025-06-08 23:23:06 | DEBUG    | system:read_load_cell:139 - Raw=61361, Weight=-43.0g
+2025-06-08 23:23:07 | INFO     | system:run_parking_system:508 - Weight: -43.0g
+2025-06-08 23:23:07 | DEBUG    | system:read_load_cell:139 - Raw=61788, Weight=-40.4g
+2025-06-08 23:23:08 | INFO     | system:run_parking_system:508 - Weight: -40.4g
+2025-06-08 23:23:08 | DEBUG    | system:read_load_cell:139 - Raw=68541, Weight=0.0g
+2025-06-08 23:23:09 | INFO     | system:run_parking_system:508 - Weight: 0.0g
+2025-06-08 23:23:10 | DEBUG    | system:read_load_cell:139 - Raw=68510, Weight=-0.2g
+2025-06-08 23:23:11 | INFO     | system:run_parking_system:508 - Weight: -0.2g
+2025-06-08 23:23:11 | DEBUG    | system:read_load_cell:139 - Raw=68521, Weight=-0.1g
+2025-06-08 23:23:12 | INFO     | system:run_parking_system:508 - Weight: -0.1g
+2025-06-08 23:23:12 | DEBUG    | system:read_load_cell:139 - Raw=75183, Weight=39.8g
+2025-06-08 23:23:13 | INFO     | system:run_parking_system:508 - Weight: 39.8g
+2025-06-08 23:23:14 | DEBUG    | system:read_load_cell:139 - Raw=73034, Weight=26.9g
+2025-06-08 23:23:15 | INFO     | system:run_parking_system:508 - Weight: 26.9g
+2025-06-08 23:23:15 | DEBUG    | system:read_load_cell:139 - Raw=81228, Weight=76.0g
+2025-06-08 23:23:16 | INFO     | system:run_parking_system:508 - Weight: 76.0g
+2025-06-08 23:23:16 | INFO     | system:run_parking_system:510 - Gate is opening
+2025-06-08 23:23:18 | INFO     | system:run_parking_system:518 - Wait for car to be in position
+2025-06-08 23:23:22 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 23:23:41 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 23:23:41 | INFO     | system:run_parking_system:534 - Closing the gate
+2025-06-08 23:23:43 | INFO     | system:run_parking_system:542 - Start parking the car
+2025-06-08 23:23:43 | INFO     | system:park_in_place:427 - Park car at floot 3000 and angle 90
+2025-06-08 23:23:43 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 23:23:43 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:43 | DEBUG    | system:rotate_steps:369 - Moving 3500 steps clockwise
+2025-06-08 23:23:43 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:44 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:45 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:46 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:46 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:47 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:48 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:23:49 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:23:49 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:23:50 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:23:51 | INFO     | system:park_in_place:430 - Rotate motor 2
+2025-06-08 23:23:51 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 30 RPM (400 steps)
+2025-06-08 23:23:51 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:23:51 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:23:52 | INFO     | system:park_in_place:432 - Moving motor 3 forward
+2025-06-08 23:23:52 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:369 - Moving 500 steps clockwise
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:23:52 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:23:53 | INFO     | system:park_in_place:434 - Moving motor 1 down
+2025-06-08 23:23:53 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:369 - Moving 1000 steps counter-clockwise
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:53 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:54 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:54 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:23:54 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:23:54 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:23:55 | INFO     | system:park_in_place:436 - Moving motor 3 backward
+2025-06-08 23:23:55 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:369 - Moving 500 steps counter-clockwise
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:23:55 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:23:56 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:23:56 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:23:56 | INFO     | system:park_in_place:438 - Moving motor 1 down
+2025-06-08 23:23:56 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:23:56 | DEBUG    | system:rotate_steps:369 - Moving 2500 steps counter-clockwise
+2025-06-08 23:23:56 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:23:56 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:23:57 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:23:57 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:23:58 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:23:58 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:23:59 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:24:00 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:24:00 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:24:01 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:24:01 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:27:15 | INFO     | system:run_parking_system:482 - GPIO setup complete
+2025-06-08 23:27:17 | INFO     | system:run_parking_system:484 - Load cell initialized
+2025-06-08 23:27:17 | INFO     | system:run_parking_system:485 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:27:17 | INFO     | system:run_parking_system:487 - Camera pipeline created
+2025-06-08 23:27:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:27:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:27:17 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:27:17 | INFO     | system:run_parking_system:490 - Stepper motors initialized and enabled
+2025-06-08 23:27:17 | INFO     | system:run_parking_system:492 - All systems initialized
+2025-06-08 23:27:17 | DEBUG    | system:read_load_cell:139 - Raw=73959, Weight=32.5g
+2025-06-08 23:27:18 | INFO     | system:run_parking_system:508 - Weight: 32.5g
+2025-06-08 23:27:19 | DEBUG    | system:read_load_cell:139 - Raw=73977, Weight=32.6g
+2025-06-08 23:27:20 | INFO     | system:run_parking_system:508 - Weight: 32.6g
+2025-06-08 23:27:20 | DEBUG    | system:read_load_cell:139 - Raw=73916, Weight=32.2g
+2025-06-08 23:27:21 | INFO     | system:run_parking_system:508 - Weight: 32.2g
+2025-06-08 23:27:21 | DEBUG    | system:read_load_cell:139 - Raw=73957, Weight=32.4g
+2025-06-08 23:27:22 | INFO     | system:run_parking_system:508 - Weight: 32.4g
+2025-06-08 23:27:23 | DEBUG    | system:read_load_cell:139 - Raw=73937, Weight=32.3g
+2025-06-08 23:27:24 | INFO     | system:run_parking_system:508 - Weight: 32.3g
+2025-06-08 23:27:24 | DEBUG    | system:read_load_cell:139 - Raw=74658, Weight=36.6g
+2025-06-08 23:27:25 | INFO     | system:run_parking_system:508 - Weight: 36.6g
+2025-06-08 23:27:26 | DEBUG    | system:read_load_cell:139 - Raw=80330, Weight=70.6g
+2025-06-08 23:27:27 | INFO     | system:run_parking_system:508 - Weight: 70.6g
+2025-06-08 23:27:27 | INFO     | system:run_parking_system:510 - Gate is opening
+2025-06-08 23:27:29 | INFO     | system:run_parking_system:518 - Wait for car to be in position
+2025-06-08 23:27:33 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 23:27:55 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 23:27:55 | INFO     | system:run_parking_system:534 - Closing the gate
+2025-06-08 23:27:57 | INFO     | system:run_parking_system:542 - Start parking the car
+2025-06-08 23:27:57 | INFO     | system:park_in_place:427 - Park car at floot 3000 and angle 90
+2025-06-08 23:27:57 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 23:27:57 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:27:57 | DEBUG    | system:rotate_steps:369 - Moving 3500 steps clockwise
+2025-06-08 23:27:57 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:27:58 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:27:59 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:00 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:00 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:01 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:02 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:03 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:03 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:04 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:05 | INFO     | system:park_in_place:430 - Rotate motor 2
+2025-06-08 23:28:05 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 23:28:05 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:05 | INFO     | system:park_in_place:432 - Moving motor 3 forward
+2025-06-08 23:28:05 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:369 - Moving 500 steps clockwise
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:28:05 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:06 | INFO     | system:park_in_place:434 - Moving motor 1 down
+2025-06-08 23:28:06 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:369 - Moving 1000 steps counter-clockwise
+2025-06-08 23:28:06 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:28:07 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:28:07 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:07 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:07 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:07 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:08 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:08 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:08 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:08 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:09 | INFO     | system:park_in_place:436 - Moving motor 3 backward
+2025-06-08 23:28:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:369 - Moving 500 steps counter-clockwise
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:09 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:10 | INFO     | system:park_in_place:438 - Moving motor 1 down
+2025-06-08 23:28:10 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:28:10 | DEBUG    | system:rotate_steps:369 - Moving 2500 steps counter-clockwise
+2025-06-08 23:28:10 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:28:10 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:28:11 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:28:11 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:28:12 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:28:12 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:28:13 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:28:13 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:28:14 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:28:14 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:28:15 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:34:19 | INFO     | system:run_parking_system:489 - GPIO setup complete
+2025-06-08 23:34:22 | INFO     | system:run_parking_system:491 - Load cell initialized
+2025-06-08 23:34:22 | INFO     | system:run_parking_system:492 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:34:22 | INFO     | system:run_parking_system:494 - Camera pipeline created
+2025-06-08 23:34:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:34:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:34:22 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:34:22 | INFO     | system:run_parking_system:497 - Stepper motors initialized and enabled
+2025-06-08 23:34:22 | INFO     | system:run_parking_system:499 - All systems initialized
+2025-06-08 23:34:22 | DEBUG    | system:read_load_cell:139 - Raw=60889, Weight=-45.8g
+2025-06-08 23:34:23 | INFO     | system:run_parking_system:515 - Weight: -45.8g
+2025-06-08 23:34:24 | DEBUG    | system:read_load_cell:139 - Raw=61588, Weight=-41.6g
+2025-06-08 23:34:25 | INFO     | system:run_parking_system:515 - Weight: -41.6g
+2025-06-08 23:34:25 | DEBUG    | system:read_load_cell:139 - Raw=64801, Weight=-22.4g
+2025-06-08 23:34:26 | INFO     | system:run_parking_system:515 - Weight: -22.4g
+2025-06-08 23:34:27 | DEBUG    | system:read_load_cell:139 - Raw=64137, Weight=-26.4g
+2025-06-08 23:34:28 | INFO     | system:run_parking_system:515 - Weight: -26.4g
+2025-06-08 23:34:28 | DEBUG    | system:read_load_cell:139 - Raw=53224, Weight=-91.7g
+2025-06-08 23:34:29 | INFO     | system:run_parking_system:515 - Weight: -91.7g
+2025-06-08 23:34:29 | DEBUG    | system:read_load_cell:139 - Raw=45774, Weight=-136.3g
+2025-06-08 23:34:30 | INFO     | system:run_parking_system:515 - Weight: -136.3g
+2025-06-08 23:34:31 | DEBUG    | system:read_load_cell:139 - Raw=42885, Weight=-153.6g
+2025-06-08 23:34:32 | INFO     | system:run_parking_system:515 - Weight: -153.6g
+2025-06-08 23:34:32 | DEBUG    | system:read_load_cell:139 - Raw=42052, Weight=-158.6g
+2025-06-08 23:34:33 | INFO     | system:run_parking_system:515 - Weight: -158.6g
+2025-06-08 23:34:33 | DEBUG    | system:read_load_cell:139 - Raw=41818, Weight=-160.0g
+2025-06-08 23:34:34 | INFO     | system:run_parking_system:515 - Weight: -160.0g
+2025-06-08 23:34:35 | DEBUG    | system:read_load_cell:139 - Raw=41817, Weight=-160.0g
+2025-06-08 23:34:36 | INFO     | system:run_parking_system:515 - Weight: -160.0g
+2025-06-08 23:34:36 | DEBUG    | system:read_load_cell:139 - Raw=41815, Weight=-160.0g
+2025-06-08 23:34:37 | INFO     | system:run_parking_system:515 - Weight: -160.0g
+2025-06-08 23:34:37 | DEBUG    | system:read_load_cell:139 - Raw=60539, Weight=-47.9g
+2025-06-08 23:34:38 | INFO     | system:run_parking_system:515 - Weight: -47.9g
+2025-06-08 23:34:39 | DEBUG    | system:read_load_cell:139 - Raw=62719, Weight=-34.9g
+2025-06-08 23:34:40 | INFO     | system:run_parking_system:515 - Weight: -34.9g
+2025-06-08 23:34:40 | DEBUG    | system:read_load_cell:139 - Raw=83512, Weight=89.7g
+2025-06-08 23:34:41 | INFO     | system:run_parking_system:515 - Weight: 89.7g
+2025-06-08 23:34:41 | INFO     | system:run_parking_system:517 - Gate is opening
+2025-06-08 23:34:43 | INFO     | system:run_parking_system:525 - Wait for car to be in position
+2025-06-08 23:34:47 | INFO     | system:read_camera:205 - Connected to OAK-1 camera: 
+2025-06-08 23:35:06 | INFO     | system:read_camera:278 - Camera released and windows closed
+2025-06-08 23:35:06 | INFO     | system:run_parking_system:541 - Closing the gate
+2025-06-08 23:35:08 | INFO     | system:run_parking_system:549 - Start parking the car
+2025-06-08 23:35:08 | INFO     | system:park_in_place:427 - Park car at floot 3000 and angle 90
+2025-06-08 23:35:08 | INFO     | system:park_in_place:428 - Moving motor 1 up
+2025-06-08 23:35:08 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:08 | DEBUG    | system:rotate_steps:369 - Moving 3500 steps clockwise
+2025-06-08 23:35:08 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:09 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:10 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:11 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:12 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:12 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:13 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:14 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:15 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:15 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:16 | INFO     | system:park_in_place:430 - Rotate motor 2
+2025-06-08 23:35:16 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 23:35:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:16 | INFO     | system:park_in_place:432 - Moving motor 3 forward
+2025-06-08 23:35:16 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:369 - Moving 500 steps clockwise
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:16 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:17 | INFO     | system:park_in_place:434 - Moving motor 1 down
+2025-06-08 23:35:17 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:369 - Moving 1000 steps counter-clockwise
+2025-06-08 23:35:17 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:18 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:18 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:18 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:18 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:19 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:19 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:19 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:19 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:19 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:20 | INFO     | system:park_in_place:436 - Moving motor 3 backward
+2025-06-08 23:35:20 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:369 - Moving 500 steps counter-clockwise
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:20 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:21 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:21 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:21 | INFO     | system:park_in_place:438 - Moving motor 1 down
+2025-06-08 23:35:21 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:21 | DEBUG    | system:rotate_steps:369 - Moving 2500 steps counter-clockwise
+2025-06-08 23:35:21 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:21 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:22 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:22 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:23 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:23 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:24 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:24 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:25 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:26 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:26 | INFO     | system:cleanup_and_exit:111 - Cleaning up GPIO...
+2025-06-08 23:35:43 | INFO     | system:run_parking_system:489 - GPIO setup complete
+2025-06-08 23:35:45 | INFO     | system:run_parking_system:491 - Load cell initialized
+2025-06-08 23:35:45 | INFO     | system:run_parking_system:492 - Reading weights... (Ctrl+C to stop)
+2025-06-08 23:35:45 | INFO     | system:run_parking_system:494 - Camera pipeline created
+2025-06-08 23:35:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:35:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:35:45 | INFO     | system:__init__:324 - Stepper motor initialized - 1600 steps/revolution
+2025-06-08 23:35:45 | INFO     | system:run_parking_system:497 - Stepper motors initialized and enabled
+2025-06-08 23:35:45 | INFO     | system:run_parking_system:499 - All systems initialized
+2025-06-08 23:35:45 | INFO     | system:pickup_from_place:444 - Pickup car at floot 3000 and angle 90
+2025-06-08 23:35:45 | INFO     | system:pickup_from_place:445 - Moving motor 1 up
+2025-06-08 23:35:45 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:45 | DEBUG    | system:rotate_steps:369 - Moving 2000 steps clockwise
+2025-06-08 23:35:45 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:46 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:46 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:46 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:47 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:47 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:48 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:48 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:49 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:49 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:49 | INFO     | system:pickup_from_place:447 - Rotating motor 2
+2025-06-08 23:35:49 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 23:35:49 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:49 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:35:49 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:50 | INFO     | system:pickup_from_place:449 - Moving motor 3 forward
+2025-06-08 23:35:50 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:369 - Moving 500 steps clockwise
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:50 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:51 | INFO     | system:pickup_from_place:451 - Moving motor 1 down
+2025-06-08 23:35:51 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:369 - Moving 1500 steps counter-clockwise
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:51 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:52 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:52 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:52 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:52 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:53 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:53 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:53 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:54 | INFO     | system:pickup_from_place:453 - Moving motor 3 backward
+2025-06-08 23:35:54 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:369 - Moving 500 steps counter-clockwise
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:54 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:35:55 | INFO     | system:pickup_from_place:455 - Moving motor 1 down
+2025-06-08 23:35:55 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:369 - Moving 3500 steps counter-clockwise
+2025-06-08 23:35:55 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:35:56 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:35:57 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:35:57 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:35:58 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:35:59 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:36:00 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:36:00 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:36:01 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:36:02 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:36:05 | INFO     | system:pickup_from_place:444 - Pickup car at floot 3000 and angle 90
+2025-06-08 23:36:05 | INFO     | system:pickup_from_place:445 - Moving motor 1 up
+2025-06-08 23:36:05 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:36:05 | DEBUG    | system:rotate_steps:369 - Moving 2000 steps clockwise
+2025-06-08 23:36:05 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:36:05 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:36:06 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:36:06 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:36:06 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:36:07 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:36:07 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:36:08 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:36:08 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:36:09 | INFO     | system:pickup_from_place:447 - Rotating motor 2
+2025-06-08 23:36:09 | DEBUG    | system:rotate_degrees:394 - Rotating 90° at 60 RPM (400 steps)
+2025-06-08 23:36:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:369 - Moving 400 steps clockwise
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:36:09 | INFO     | system:pickup_from_place:449 - Moving motor 3 forward
+2025-06-08 23:36:09 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:369 - Moving 500 steps clockwise
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:36:09 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 50%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 60%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 70%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 80%
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 90%
+2025-06-08 23:36:10 | INFO     | system:pickup_from_place:451 - Moving motor 1 down
+2025-06-08 23:36:10 | DEBUG    | system:enable:329 - Motor enabled
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:369 - Moving 1500 steps counter-clockwise
+2025-06-08 23:36:10 | DEBUG    | system:rotate_steps:378 - Progress: 0%
+2025-06-08 23:36:11 | DEBUG    | system:rotate_steps:378 - Progress: 10%
+2025-06-08 23:36:11 | DEBUG    | system:rotate_steps:378 - Progress: 20%
+2025-06-08 23:36:11 | DEBUG    | system:rotate_steps:378 - Progress: 30%
+2025-06-08 23:36:12 | DEBUG    | system:rotate_steps:378 - Progress: 40%
+2025-06-08 23:36:12 | DEBUG    | system:rotate_steps:378 - Progress: 50%

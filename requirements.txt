@@ -1,0 +1,14 @@
+opencv-python==4.11.0.86
+ultralytics==8.3.141
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+loguru>=0.7.0
+depthai
+
+# Static file serving
+aiofiles==23.2.1
+
+# For the main parking system (uncomment when integrating)
+RPi.GPIO>=0.7.1
+hx711>=1.0.0

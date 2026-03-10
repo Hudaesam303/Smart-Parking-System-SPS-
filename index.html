@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automated Parking System</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        min-width: 400px;
+        backdrop-filter: blur(10px);
+      }
+
+      .logo {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        color: #333;
+      }
+
+      h1 {
+        color: #333;
+        margin-bottom: 30px;
+        font-weight: 300;
+        letter-spacing: 1px;
+      }
+
+      .input-group {
+        margin-bottom: 25px;
+        text-align: left;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        color: #555;
+        font-weight: 500;
+      }
+
+      input {
+        width: 100%;
+        padding: 15px;
+        border: 2px solid #e1e1e1;
+        border-radius: 10px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        background: rgba(255, 255, 255, 0.8);
+      }
+
+      input:focus {
+        outline: none;
+        border-color: #667eea;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+      }
+
+      .position-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-bottom: 25px;
+      }
+
+      .position-btn {
+        padding: 12px;
+        border: 2px solid #e1e1e1;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.8);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: 500;
+      }
+
+      .position-btn:hover {
+        background: rgba(102, 126, 234, 0.1);
+        border-color: #667eea;
+        transform: translateY(-2px);
+      }
+
+      .position-btn.selected {
+        background: #667eea;
+        color: white;
+        border-color: #667eea;
+      }
+
+      .submit-btn {
+        background: linear-gradient(45deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        width: 100%;
+      }
+
+      .submit-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+      }
+
+      .submit-btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .status {
+        margin-top: 20px;
+        padding: 15px;
+        border-radius: 10px;
+        font-weight: 500;
+        opacity: 0;
+        transition: all 0.3s ease;
+      }
+
+      .status.show {
+        opacity: 1;
+      }
+
+      .status.success {
+        background: rgba(76, 175, 80, 0.1);
+        color: #4caf50;
+        border: 1px solid rgba(76, 175, 80, 0.3);
+      }
+
+      .status.error {
+        background: rgba(244, 67, 54, 0.1);
+        color: #f44336;
+        border: 1px solid rgba(244, 67, 54, 0.3);
+      }
+
+      .status.info {
+        background: rgba(33, 150, 243, 0.1);
+        color: #2196f3;
+        border: 1px solid rgba(33, 150, 243, 0.3);
+      }
+
+      .loading {
+        display: none;
+        margin: 20px 0;
+      }
+
+      .spinner {
+        border: 3px solid rgba(102, 126, 234, 0.3);
+        border-top: 3px solid #667eea;
+        border-radius: 50%;
+        width: 30px;
+        height: 30px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .position-info {
+        font-size: 12px;
+        color: #666;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo"><img src="static/icon.png" /></div>
+      <h1>Automated Parking System</h1>
+
+      <form id="parkingForm">
+        <div class="input-group">
+          <label for="otp">Enter OTP Code:</label>
+          <input
+            type="text"
+            id="otp"
+            name="otp"
+            placeholder="Enter your unique code"
+            maxlength="10"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Select Parking Position:</label>
+          <div class="position-grid">
+            <div class="position-btn" data-position="1">
+              Pos 1<br /><span class="position-info">F1-1</span>
+            </div>
+            <div class="position-btn" data-position="2">
+              Pos 2<br /><span class="position-info">F1-2</span>
+            </div>
+            <div class="position-btn" data-position="3">
+              Pos 3<br /><span class="position-info">F1-3</span>
+            </div>
+            <div class="position-btn" data-position="4">
+              Pos 4<br /><span class="position-info">F1-4</span>
+            </div>
+            <div class="position-btn" data-position="5">
+              Pos 5<br /><span class="position-info">F2-1</span>
+            </div>
+            <div class="position-btn" data-position="6">
+              Pos 6<br /><span class="position-info">F2-2</span>
+            </div>
+            <div class="position-btn" data-position="7">
+              Pos 7<br /><span class="position-info">F2-3</span>
+            </div>
+            <div class="position-btn" data-position="8">
+              Pos 8<br /><span class="position-info">F2-4</span>
+            </div>
+            <div class="position-btn" data-position="9">
+              Pos 9<br /><span class="position-info">F3-1</span>
+            </div>
+            <div class="position-btn" data-position="10">
+              Pos 10<br /><span class="position-info">F3-2</span>
+            </div>
+            <div class="position-btn" data-position="11">
+              Pos 11<br /><span class="position-info">F3-3</span>
+            </div>
+            <div class="position-btn" data-position="12">
+              Pos 12<br /><span class="position-info">F3-4</span>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">
+          Initialize System
+        </button>
+      </form>
+
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Processing request...</p>
+      </div>
+
+      <div class="status" id="status"></div>
+    </div>
+
+    <script>
+      let selectedPosition = null;
+
+      // Position selection logic
+      document.querySelectorAll(".position-btn").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          // Remove previous selection
+          document
+            .querySelectorAll(".position-btn")
+            .forEach((b) => b.classList.remove("selected"));
+
+          // Add selection to clicked button
+          this.classList.add("selected");
+          selectedPosition = parseInt(this.dataset.position);
+        });
+      });
+
+      // Form submission
+      document
+        .getElementById("parkingForm")
+        .addEventListener("submit", async function (e) {
+          e.preventDefault();
+
+          const otp = document.getElementById("otp").value.trim();          if (!otp) {
+            showStatus("Please enter an OTP code", "error");
+            return;
+          }
+
+          if (!selectedPosition) {
+            showStatus("Please select a parking position", "error");
+            return;
+          }
+
+          // Show loading
+          document.getElementById("loading").style.display = "block";
+          document.getElementById("submitBtn").disabled = true;
+
+          try {
+            const response = await fetch("/api/parking", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                otp: otp,
+                position: selectedPosition,
+              }),
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+              showStatus(result.message, "success");
+
+              // Reset form after successful submission
+              setTimeout(() => {
+                document.getElementById("otp").value = "";
+                document
+                  .querySelectorAll(".position-btn")
+                  .forEach((b) => b.classList.remove("selected"));
+                selectedPosition = null;
+                hideStatus();
+              }, 3000);
+            } else {
+              // FastAPI returns error details in 'detail' field for validation errors
+              const errorMessage =
+                result.detail || result.error || "An error occurred";
+              showStatus(errorMessage, "error");
+            }
+          } catch (error) {
+            showStatus("Network error. Please try again.", "error");
+            console.error("Error:", error);
+          } finally {
+            // Hide loading
+            document.getElementById("loading").style.display = "none";
+            document.getElementById("submitBtn").disabled = false;
+          }
+        });
+
+      function showStatus(message, type) {
+        const statusDiv = document.getElementById("status");
+        statusDiv.textContent = message;
+        statusDiv.className = `status ${type} show`;
+      }
+
+      function hideStatus() {
+        const statusDiv = document.getElementById("status");
+        statusDiv.classList.remove("show");
+      }
+
+      // Auto-hide status after 5 seconds
+      let statusTimeout;
+      document
+        .getElementById("status")
+        .addEventListener("transitionend", function (e) {
+          if (e.target.classList.contains("show")) {
+            clearTimeout(statusTimeout);
+            statusTimeout = setTimeout(hideStatus, 5000);
+          }
+        });
+
+      // OTP input formatting
+      document.getElementById("otp").addEventListener("input", function (e) {
+        // Convert to uppercase and remove invalid characters
+        this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+      });
+    </script>
+  </body>
+</html>
